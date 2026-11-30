@@ -49,7 +49,7 @@ file_paradas = open('dados/Paradas.json')
 data_paradas = json.load(file_paradas)
 
 df_paradas = pd.DataFrame.from_dict(data_paradas)
-df_paradas['Data Inic'] = pd.to_datetime(df_paradas['Data Inic'], format='%d/%m/%Y')
+df_paradas['Data Inic'] = pd.to_datetime(df_paradas['Data Inic'], format='%d/%m/%Y %H:%M')
 
 file_rm.close()
 file_sm.close()
