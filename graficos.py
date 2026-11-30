@@ -17,7 +17,7 @@ import pandas as pd
 #grafico_parada_mensal.update_layout(yaxis_title = 'Parada')
 
 # Ler arquivo JSON
-df = pd.read_json("Paradas.json")
+df = pd.read_json("paradas.json")
 
 
 # Conferir dados
