@@ -79,7 +79,3 @@ grafico_tempo = px.bar(
 grafico_tempo.update_traces(textposition="outside")
 
 
-st.plotly_chart(
-    grafico_tempo,
-    use_container_width=True
-)
