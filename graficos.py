@@ -1,5 +1,5 @@
 import plotly.express as px
-from utils import df_paradas
+from dataset import df_paradas
 import streamlit as st
 import pandas as pd
 
