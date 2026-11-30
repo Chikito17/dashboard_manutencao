@@ -4,7 +4,7 @@ from utils import df_parada_mensal
 grafico_parada_mensal = px.line(
     df_parada_mensal,
    x= 'Mes',
-   y='Duracao',
+   y='Duração',
     markers= True,
     range_y=(0, df_parada_mensal.max()),
     color= 'Ano',
