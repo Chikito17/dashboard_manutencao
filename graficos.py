@@ -48,7 +48,7 @@ grafico_qtd.update_traces(textposition="outside")
 # ===========================
 
 df_tempo_paradas = (
-    df_paradas.groupby("Equipe")["Dur. Prev."]
+    df_paradas.groupby("Equipe")["Duração (decimal)"]
       .sum()
       .reset_index(name="Tempo Total")
 )
