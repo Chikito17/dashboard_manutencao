@@ -56,7 +56,7 @@ df_tempo_paradas = (
 
 grafico_tempo = px.bar(
     df_tempo_paradas,
-    x="Equipe",
+    x="Cons.",
     y="Tempo Total",
     text="Tempo Total",
     title="Tempo Total de Parada por Equipe",
