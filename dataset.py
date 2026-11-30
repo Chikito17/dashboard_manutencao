@@ -45,11 +45,11 @@ df_vaziodcv = pd.DataFrame.from_dict(data_vaziodcv)
 
 
 # Paradas
-file_paradas = open('dados/Paradas.json')
-data_paradas = json.load(file_paradas)
+#file_paradas = open('dados/Paradas.json')
+#data_paradas = json.load(file_paradas)
 
-df_paradas = pd.DataFrame.from_dict(data_paradas)
-df_paradas['Data Inic'] = pd.to_datetime(df_paradas['Data Inic'], format='%d/%m/%Y')
+#df_paradas = pd.DataFrame.from_dict(data_paradas)
+#df_paradas['Data Inic'] = pd.to_datetime(df_paradas['Data Inic'], format='%d/%m/%Y')
 
 file_rm.close()
 file_sm.close()
@@ -58,4 +58,4 @@ file_smf.close()
 file_dcv.close()
 file_dcv700.close()
 file_vaziodcv.close()
-file_paradas.close()
+#file_paradas.close()
