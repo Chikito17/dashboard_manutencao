@@ -16,15 +16,9 @@ import pandas as pd
 
 #grafico_parada_mensal.update_layout(yaxis_title = 'Parada')
 
-# Ler arquivo JSON
-#df = pd.read_json("paradas.json")
 
+# Quantidade de paradas por Equipe
 
-
-# ===========================
-# Quantidade de paradas
-# por Equipe
-# ===========================
 
 df_qtd_paradas = (
     df_paradas.groupby("Equipe")
@@ -54,7 +48,7 @@ grafico_qtd.update_traces(textposition="outside")
 # ===========================
 
 df_tempo_paradas = (
-    df_paradas.groupby("Equipe")["Duração"]
+    df_paradas.groupby("Equipe")["Dur. Prev."]
       .sum()
       .reset_index(name="Tempo Total")
 )
