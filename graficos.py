@@ -1,5 +1,5 @@
 import plotly.express as px
-#from utils import df_parada_mensal
+from utils import df_paradas
 import streamlit as st
 import pandas as pd
 
@@ -17,7 +17,7 @@ import pandas as pd
 #grafico_parada_mensal.update_layout(yaxis_title = 'Parada')
 
 # Ler arquivo JSON
-df = pd.read_json("paradas.json")
+#df = pd.read_json("paradas.json")
 
 
 # Conferir dados
@@ -30,7 +30,7 @@ st.write(df)
 # ===========================
 
 df_qtd_paradas = (
-    df.groupby("Equipe")
+    df_paradas.groupby("Equipe")
       .size()
       .reset_index(name="Quantidade")
 )
@@ -57,7 +57,7 @@ grafico_qtd.update_traces(textposition="outside")
 # ===========================
 
 df_tempo_paradas = (
-    df.groupby("Equipe")["Duração"]
+    df_paradas.groupby("Equipe")["Duração"]
       .sum()
       .reset_index(name="Tempo Total")
 )
