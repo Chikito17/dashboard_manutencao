@@ -1,5 +1,5 @@
 import streamlit as st 
-from graficos import grafico_tempo, grafico_qtd
+from graficos import grafico_tempo, grafico_qtd, grafico_qtd_eq
 
 st.title('Indices de Paradas LTQ') # Titulo da aplicacao
 
@@ -13,5 +13,10 @@ use_container_width=True
   
 st.plotly_chart(
     grafico_qtd,
+    use_container_width=True
+)
+
+st.plotly_chart(
+    grafico_qtd_eq,
     use_container_width=True
 )

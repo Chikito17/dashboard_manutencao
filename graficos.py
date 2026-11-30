@@ -70,3 +70,27 @@ grafico_tempo = px.bar(
 grafico_tempo.update_traces(textposition="outside")
 
 
+
+# Parada por Equipamento
+
+df_qtd_paradas_eq = (
+    df_paradas.groupby("Parada")
+      .size()
+      .reset_index(name="Quantidade")
+)
+
+
+grafico_qtd_eq = px.bar(
+    df_qtd_paradas_eq,
+    x="Parada",
+    y="Quantidade",
+    text="Quantidade",
+    title="Quantidade de Paradas por Equipamento",
+    labels={
+        "Quantidade": "Quantidade de Paradas",
+        "Parada": "Parada"
+    }
+)
+
+grafico_qtd_eq.update_traces(textposition="outside")
+
