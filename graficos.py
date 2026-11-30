@@ -20,9 +20,6 @@ import pandas as pd
 #df = pd.read_json("paradas.json")
 
 
-# Conferir dados
-st.write(df)
-
 
 # ===========================
 # Quantidade de paradas
