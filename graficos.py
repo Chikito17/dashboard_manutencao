@@ -5,6 +5,7 @@ import streamlit as st
 import pandas as pd
 
 #############################################################################################
+# Tempo de Parada por Mes
 df_parada_mensal["Horas"] = (
     df_parada_mensal["Dur. Prev."].dt.total_seconds() / 3600
 )
@@ -58,11 +59,14 @@ df_tempo_paradas = (
       .reset_index(name="Tempo Total")
 )
 
+df_tempo_paradas["Horas"] = (
+    df_parada_mensal["Dur. Prev."].dt.total_seconds() / 3600
+)
 
 grafico_tempo = px.bar(
     df_tempo_paradas,
     x="Equipe",
-    y="Tempo Total",
+    y="Horas",
     text="Tempo Total",
     title="Tempo Total de Parada por Equipe",
     labels={
