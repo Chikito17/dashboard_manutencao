@@ -108,29 +108,52 @@ grafico_qtd_eq.update_traces(textposition="outside")
 
 
 ##########################################################################################
-# Grafico por Letra
+# Converter Duração para horas decimais
+df_paradas["Horas"] = (
+    pd.to_timedelta(
+        df_paradas["Duração"]
+        .fillna("00:00")
+        .replace("", "00:00") + ":00"
+    )
+    .dt.total_seconds() / 3600
+)
+
+
+# Tempo de parada por Letra
+df_letra = (
+    df_paradas.groupby("Letra")["Horas"]
+    .sum()
+    .reset_index()
+)
+
 grafico_letra = px.pie(
-    df_paradas,
+    df_letra,
     names="Letra",
-    title="Distribuição de Paradas por Letra",
-    hole=0.3
+    values="Horas",
+    title="Tempo de Parada por Letra",
+    hole=0.35
 )
 
 grafico_letra.update_traces(
-    textinfo="percent+label"
+    textinfo="percent+label+value"
 )
 
 
-###############################################################################################
-# Grafico por natureza de Parada
+# Tempo de parada por Natureza
+df_natureza = (
+    df_paradas.groupby("Natureza")["Horas"]
+    .sum()
+    .reset_index()
+)
 
 grafico_natureza = px.pie(
-    df_paradas,
+    df_natureza,
     names="Natureza",
-    title="Distribuição de Paradas por Natureza",
-    hole=0.3
+    values="Horas",
+    title="Tempo de Parada por Natureza",
+    hole=0.35
 )
 
 grafico_natureza.update_traces(
-    textinfo="percent+label"
+    textinfo="percent+label+value"
 )
