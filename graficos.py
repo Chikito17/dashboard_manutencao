@@ -49,8 +49,7 @@ grafico_qtd = px.bar(
 grafico_qtd.update_traces(textposition="outside")
 
 #################################################################################################
-# ===========================
-# Soma da duração
+# Tempo de Paradas por equipe
 
 
 df_tempo_paradas = (
@@ -58,12 +57,15 @@ df_tempo_paradas = (
       .sum()
       .reset_index(name="Tempo Total")
 )
+df_tempo_paradas["Horas"] = (
+    df_tempo_paradas["Dur. Prev."].dt.total_seconds() / 3600
+)
 
 
 grafico_tempo = px.bar(
     df_tempo_paradas,
     x="Equipe",
-    y="Tempo Total",
+    y="Horas",
     text="Tempo Total",
     title="Tempo Total de Parada por Equipe",
     labels={
