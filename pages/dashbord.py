@@ -5,7 +5,7 @@ st.markdown(
     """
     <h1 style="
         color:#FF5C00;
-        text-align:center;
+        text-align:left;
     ">
     Indices de Parada LTQ
     </h1>
