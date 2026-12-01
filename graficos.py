@@ -40,10 +40,12 @@ grafico_qtd = px.bar(
     y="Quantidade",
     text="Quantidade",
     title="Quantidade de Paradas por Equipe",
+    color="Equipe",
     labels={
         "Quantidade": "Quantidade de Paradas",
         "Equipe": "Equipe"
     }
+    
 )
 
 grafico_qtd.update_traces(textposition="outside")
