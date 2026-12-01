@@ -14,7 +14,7 @@ st.markdown(
         color:#FF5C00;
         text-align:center;
     ">
-    Dashboard Manutenção LTQ - AGM
+    Manutenção LTQ - AGM
     </h1>
     """,
     unsafe_allow_html=True
