@@ -43,6 +43,12 @@ data_ht = json.load(file_ht)
 
 df_ht = pd.DataFrame.from_dict(data_ht)
 
+# WB3
+file_wb = open('dados/WB.json')
+data_wb = json.load(file_wb)
+
+df_wb = pd.DataFrame.from_dict(data_wb)
+
 # Falha Vazio
 file_vaziodcv = open('dados/vazio.json')
 data_vaziodcv = json.load(file_vaziodcv)
@@ -67,11 +73,7 @@ df_paradas["Dur. Prev."] = pd.to_timedelta(
 )
 
 
-# WB3
-#file_wb = open('dados/WB3_j.json')
-#data_wb = json.load(file_wb)
 
-#df_wb = pd.DataFrame.from_dict(data_wb)
 
 
 
