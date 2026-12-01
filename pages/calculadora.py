@@ -14,7 +14,7 @@ st.markdown(
 
 st.title('Sinal de Entrada') 
 with st.sidebar.expander('Corrente/Tensão'):
-    sinal = st.slider('Sinal', -20 , 20.0, 1.0, 0.5 )
+    sinal = st.slider('Sinal', -20.0 , 20.0, 1.0, 0.5 )
 
 col1, col2 = st.columns(2)
 
