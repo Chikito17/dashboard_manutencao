@@ -4,6 +4,7 @@ from utils import df_parada_mensal
 import streamlit as st
 import pandas as pd
 
+#############################################################################################
 df_parada_mensal["Horas"] = (
     df_parada_mensal["Dur. Prev."].dt.total_seconds() / 3600
 )
@@ -21,7 +22,7 @@ grafico_parada_mensal = px.line(
 grafico_parada_mensal.update_layout(
     yaxis_title="Horas de Parada"
 )
-
+#################################################################################################
 # Quantidade de paradas por Equipe
 
 
@@ -33,7 +34,7 @@ df_qtd_paradas = (
 
 
 grafico_qtd = px.bar(
-    df_parada_mensal,
+    df_qtd_paradas,
     x="Equipe",
     y="Quantidade",
     text="Quantidade",
@@ -46,11 +47,10 @@ grafico_qtd = px.bar(
 
 grafico_qtd.update_traces(textposition="outside")
 
-
+#################################################################################################
 # ===========================
 # Soma da duração
-# por Equipe
-# ===========================
+
 
 df_tempo_paradas = (
     df_paradas.groupby("Equipe")["Duração (decimal)"]
@@ -74,7 +74,7 @@ grafico_tempo = px.bar(
 
 grafico_tempo.update_traces(textposition="outside")
 
-
+#################################################################################################
 
 # Parada por Equipamento
 
