@@ -7,7 +7,18 @@ from dataset import df_smf
 
 st.set_page_config(layout='wide') # Para usar toda a janela
 
-st.title('Manutenção LTQ - AGM') # Titulo da aplicacao
+#st.title('Manutenção LTQ - AGM') # Titulo da aplicacao
+st.markdown(
+    """
+    <h1 style="
+        color:#FF5C00;
+        text-align:center;
+    ">
+    Dashboard Manutenção LTQ - AGM
+    </h1>
+    """,
+    unsafe_allow_html=True
+)
 
 st.sidebar.title('Filtros PLC:') # Essa linha cria uma aba removivel com o nome Fitros
 
