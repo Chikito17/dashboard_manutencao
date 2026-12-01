@@ -3,7 +3,17 @@ from dataset import df_dcv
 from dataset import df_dcv700
 from dataset import df_vaziodcv
 
-st.title('Acionamentos')
+st.markdown(
+    """
+    <h1 style="
+        color:#FF5C00;
+        text-align:center;
+    ">
+    Acionamentos
+    </h1>
+    """,
+    unsafe_allow_html=True
+)
 
 #################### Codigo para os Paramentros
 st.sidebar.title('Filtro DCV:')
