@@ -33,9 +33,9 @@ df_qtd_paradas = (
 
 
 grafico_qtd = px.bar(
-    df_qtd_paradas,
+    df_parada_mensal,
     x="Equipe",
-    y="Quantidade",
+    y="Horas",
     text="Quantidade",
     title="Quantidade de Paradas por Equipe",
     labels={
