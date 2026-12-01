@@ -50,29 +50,36 @@ grafico_qtd.update_traces(textposition="outside")
 
 #################################################################################################
 # Tempo de Paradas por equipe
-df_tempo_paradas = (
-    df_paradas.groupby("Equipe")["Duração"]
-      .sum()
-      .reset_index(name="Tempo Total")
+# Converter Duração para timedelta
+df_paradas["Duração_td"] = pd.to_timedelta(
+    df_paradas["Duração"]
+    .fillna("00:00")
+    .replace("", "00:00") + ":00"
 )
+
+# Somar tempo de parada por Equipe
+df_tempo_paradas = (
+    df_paradas.groupby("Equipe")["Duração_td"]
+    .sum()
+    .reset_index(name="Tempo Total")
+)
+
+# Converter o total para horas decimais
 df_tempo_paradas["Horas"] = (
-    df_parada_mensal["Dur. Prev."].dt.total_seconds() / 3600
+    df_tempo_paradas["Tempo Total"].dt.total_seconds() / 3600
 )
 
 grafico_tempo = px.bar(
     df_tempo_paradas,
     x="Equipe",
     y="Horas",
-    text="Tempo Total",
+    text="Horas",
     title="Tempo Total de Parada por Equipe",
-    #labels={
-    #    "Tempo Total": "Tempo de Parada",
-    #    "Equipe": "Equipe"
-    #}
 )
 
-
-grafico_tempo.update_traces(textposition="outside")
+grafico_tempo.update_layout(
+    yaxis_title="Horas de Parada"
+)
 
 #################################################################################################
 
