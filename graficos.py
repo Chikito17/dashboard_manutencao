@@ -24,19 +24,17 @@ grafico_parada_mensal.update_layout(
 
 # Quantidade de paradas por Equipe
 
+
 df_qtd_paradas = (
     df_paradas.groupby("Equipe")
       .size()
       .reset_index(name="Quantidade")
 )
 
-df_qtd_paradas["Horas"] = (
-    df_parada_mensal["Dur. Prev."].dt.total_seconds() / 3600
-)
 
 grafico_qtd = px.bar(
-    df_qtd_paradas,
-    x="Horas",
+    df_parada_mensal,
+    x="Equipe",
     y="Quantidade",
     text="Quantidade",
     title="Quantidade de Paradas por Equipe",
