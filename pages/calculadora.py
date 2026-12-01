@@ -12,8 +12,8 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-
-with st.sidebar.expander('Corrente (mA)'):
+st.title('Corrente 4 a 20 mA - AGM') # Titulo da aplicacao
+with st.sidebar.expander('4 a 20(mA)'):
     sinal = st.slider('Sinal de Entrada', 4.0 ,20.0, 4.0, 0.1 )
 
 col1, col2 = st.columns(2)
