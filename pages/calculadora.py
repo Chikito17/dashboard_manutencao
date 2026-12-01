@@ -1,7 +1,7 @@
 import streamlit as st 
 
-with st.sidebar.expander('Sinal 4 a 20 mA'):
-    sinal = st.slider('Sinal de Entrada', 0, 20, 0, 0.1)
+with st.sidebar.expander('Sinal 4 a 20 (mA)'):
+    sinal = st.slider('Sinal de Entrada', 0.0, 20.0, 0.0, 0.1)
 
 col1, col2 = st.columns(2)
 
