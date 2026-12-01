@@ -26,8 +26,6 @@ if filtro_desc:
     df_filtrado = df_filtrado[df_filtrado['grupo'] == filtro_desc]
     
 
-
-
 ##################### Codigo para as Falhas
 st.sidebar.title('Codigo de Falha:')
 filtro_falha = st.sidebar.text_input('Digite o codigo')
