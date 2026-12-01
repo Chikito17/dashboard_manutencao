@@ -138,10 +138,31 @@ grafico_letra.update_traces(
     textinfo="percent+label+value"
 )
 
-
+###########################################################################################
 # Tempo de parada por Natureza
+# Soma das horas por Natureza
 df_natureza = (
     df_paradas.groupby("Natureza")["Horas"]
+    .sum()
+    .reset_index()
+)
+
+# Calcula percentual
+total_horas = df_natureza["Horas"].sum()
+
+df_natureza["Percentual"] = (
+    df_natureza["Horas"] / total_horas
+)
+
+# Agrupa valores menores que 5% como Outros
+df_natureza.loc[
+    df_natureza["Percentual"] < 0.05,
+    "Natureza"
+] = "Outros"
+
+# Soma novamente após agrupar
+df_natureza = (
+    df_natureza.groupby("Natureza")["Horas"]
     .sum()
     .reset_index()
 )
@@ -155,5 +176,5 @@ grafico_natureza = px.pie(
 )
 
 grafico_natureza.update_traces(
-    textinfo="percent+label+value"
+    textinfo="percent+label"
 )
