@@ -4,16 +4,14 @@ from utils import df_parada_mensal
 import streamlit as st
 import pandas as pd
 
-# Converter Duração para tempo
-df_paradas["Duração_td"] = pd.to_timedelta(df_paradas["Duração"] + ":00")
-
-# Somar todas as paradas
-tempo_total = df_paradas["Duração_td"].sum()
+df_parada_mensal["Horas"] = (
+    df_parada_mensal["Dur. Prev."].dt.total_seconds() / 3600
+)
 
 grafico_parada_mensal = px.line(
     df_parada_mensal,
     x="Mes",
-    y=tempo_total,
+    y="Horas",
     markers=True,
     color="Ano",
     line_dash="Ano",
@@ -21,9 +19,8 @@ grafico_parada_mensal = px.line(
 )
 
 grafico_parada_mensal.update_layout(
-    yaxis_title="Parada (h)"
+    yaxis_title="Horas de Parada"
 )
-
 
 # Quantidade de paradas por Equipe
 
