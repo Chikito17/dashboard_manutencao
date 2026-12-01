@@ -68,10 +68,10 @@ grafico_tempo = px.bar(
     y="Horas",
     text="Tempo Total",
     title="Tempo Total de Parada por Equipe",
-    labels={
-        "Tempo Total": "Tempo de Parada",
-        "Equipe": "Equipe"
-    }
+    #labels={
+    #    "Tempo Total": "Tempo de Parada",
+    #    "Equipe": "Equipe"
+    #}
 )
 
 
