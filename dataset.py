@@ -61,14 +61,14 @@ df_paradas["Dur. Prev."] = pd.to_timedelta(
 
 
 # WB3
-file_wb = open('dados/WB3_J.json')
+file_wb = open('dados/WB3_j.json')
 data_wb = json.load(file_wb)
 
 df_wb = pd.DataFrame.from_dict(data_wb)
 
 
 # Heating
-file_ht = open('dados/HEAT_J.json')
+file_ht = open('dados/HEAT_j.json')
 data_ht = json.load(file_ht)
 
 df_ht = pd.DataFrame.from_dict(data_ht)
