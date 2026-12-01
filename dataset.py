@@ -38,7 +38,7 @@ data_dcv700 = json.load(file_dcv700)
 df_dcv700 = pd.DataFrame.from_dict(data_dcv700)
 
 # Heating
-file_ht = open('dados/HEAT_j.json')
+file_ht = open('dados/HEAT.json')
 data_ht = json.load(file_ht)
 
 df_ht = pd.DataFrame.from_dict(data_ht)
