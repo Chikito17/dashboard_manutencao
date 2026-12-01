@@ -23,8 +23,9 @@ with col1:
     s_max = float(st.number_input("Sinal Max"))
     r_min = float(st.number_input("Range Min"))
     r_max = float(st.number_input("Range Max"))
-    valor_ma = ((sinal - s_min) / (s_max - s_min)) * (r_max - r_min)
+    if (r_max !=0) and (s_max - s_min) > 0:
+        valor_ma = ((sinal - s_min) / (s_max - s_min)) * (r_max - r_min)
+    else: valor_ma = 0.0
 
 with col2:
-    if (r_max !=0) and (s_max - s_min) > 0:
-        st.metric('Unidade de Engenharia', valor_ma)
+    st.metric('Unidade de Engenharia', valor_ma)
