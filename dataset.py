@@ -50,6 +50,11 @@ data_paradas = json.load(file_paradas)
 
 df_paradas = pd.DataFrame.from_dict(data_paradas)
 df_paradas['Data Inic'] = pd.to_datetime(df_paradas['Data Inic'], format='%d/%m/%Y %H:%M')
+df_paradas["Dur. Prev."] = (
+    df_paradas["Dur. Prev."]
+    .fillna("00:00")
+    .replace("", "00:00")
+)
 df_paradas["Dur. Prev."] = pd.to_timedelta(
     df_paradas["Dur. Prev."] + ":00"
 )
