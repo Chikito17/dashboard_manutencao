@@ -26,5 +26,5 @@ with col1:
     valor_ma = ((sinal - s_min) / (s_max - s_min)) * (r_max - r_min)
 
 with col2:
-    if (s_max and r_max) > 0:
+    if s_max and r_max and (s_max - s_min) > 0:
         st.metric('Unidade de Engenharia', valor_ma)
