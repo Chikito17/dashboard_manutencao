@@ -50,17 +50,14 @@ grafico_qtd.update_traces(textposition="outside")
 
 #################################################################################################
 # Tempo de Paradas por equipe
-
-
 df_tempo_paradas = (
-    df_paradas.groupby("Equipe")["Duração (decimal)"]
+    df_paradas.groupby("Equipe")["Duração"]
       .sum()
       .reset_index(name="Tempo Total")
 )
 df_tempo_paradas["Horas"] = (
     df_parada_mensal["Dur. Prev."].dt.total_seconds() / 3600
 )
-
 
 grafico_tempo = px.bar(
     df_tempo_paradas,
