@@ -12,7 +12,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-st.title('Sinal de Entrada') 
+st.title('Configure os Ranges do Sinal') 
 with st.sidebar.expander('Corrente/Tensão'):
     sinal = st.slider('Sinal', -20.0 , 20.0, 1.0, 0.5 )
 
@@ -26,4 +26,5 @@ with col1:
     valor_ma = ((sinal - s_min) / (s_max - s_min)) * (r_max - r_min)
 
 with col2:
-    st.metric('Unidade de Engenharia', valor_ma)
+    if (s_max and r_max) > 0:
+        st.metric('Unidade de Engenharia', valor_ma)
