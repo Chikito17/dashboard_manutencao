@@ -75,6 +75,7 @@ grafico_tempo = px.bar(
     y="Horas",
     text="Horas",
     title="Tempo Total de Parada por Equipe",
+    color="Equipe"
 )
 
 grafico_tempo.update_layout(
