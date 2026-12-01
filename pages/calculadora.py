@@ -7,6 +7,6 @@ col1, col2 = st.columns(2)
 
 with col1:
     r_min = float(st.number_input("Range Min"))
-    r_max = float(st.number_input("Range Min"))
+    r_max = float(st.number_input("Range Max"))
     valor_ma = ((sinal - r_min) / (r_max - r_min)) * r_max
     st.metric('Sinal Convertido', valor_ma)
