@@ -59,6 +59,20 @@ df_paradas["Dur. Prev."] = pd.to_timedelta(
     df_paradas["Dur. Prev."] + ":00"
 )
 
+
+# WB3
+file_wb = open('dados/WB3_J.json')
+data_wb = json.load(file_wb)
+
+df_wb = pd.DataFrame.from_dict(data_wb)
+
+
+# Heating
+file_ht = open('dados/HEAT_J.json')
+data_ht = json.load(file_ht)
+
+df_ht = pd.DataFrame.from_dict(data_ht)
+
 file_rm.close()
 file_sm.close()
 file_dc.close()
@@ -67,3 +81,5 @@ file_dcv.close()
 file_dcv700.close()
 file_vaziodcv.close()
 file_paradas.close()
+file_wb.close()
+file_ht.close()
