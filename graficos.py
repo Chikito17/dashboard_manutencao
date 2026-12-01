@@ -106,3 +106,31 @@ grafico_qtd_eq = px.bar(
 
 grafico_qtd_eq.update_traces(textposition="outside")
 
+
+##########################################################################################
+# Grafico por Letra
+grafico_letra = px.pie(
+    df_paradas,
+    names="Letra",
+    title="Distribuição de Paradas por Letra",
+    hole=0.3
+)
+
+grafico_letra.update_traces(
+    textinfo="percent+label"
+)
+
+
+###############################################################################################
+# Grafico por natureza de Parada
+
+grafico_natureza = px.pie(
+    df_paradas,
+    names="Natureza",
+    title="Distribuição de Paradas por Natureza",
+    hole=0.3
+)
+
+grafico_natureza.update_traces(
+    textinfo="percent+label"
+)
