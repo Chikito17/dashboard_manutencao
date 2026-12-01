@@ -7,7 +7,7 @@ st.markdown(
     """
     <h1 style="
         color:#FF5C00;
-        text-align:center;
+        text-align:left;
     ">
     Acionamentos
     </h1>
