@@ -58,7 +58,7 @@ df_tempo_paradas = (
       .reset_index(name="Tempo Total")
 )
 df_tempo_paradas["Horas"] = (
-    df_tempo_paradas["Dur. Prev."].dt.total_seconds() / 3600
+    df_parada_mensal["Dur. Prev."].dt.total_seconds() / 3600
 )
 
 
