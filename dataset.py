@@ -37,11 +37,18 @@ data_dcv700 = json.load(file_dcv700)
 
 df_dcv700 = pd.DataFrame.from_dict(data_dcv700)
 
+# Heating
+file_ht = open('dados/HEAT_j.json')
+data_ht = json.load(file_ht)
+
+df_ht = pd.DataFrame.from_dict(data_ht)
+
 # Falha Vazio
 file_vaziodcv = open('dados/vazio.json')
 data_vaziodcv = json.load(file_vaziodcv)
 
 df_vaziodcv = pd.DataFrame.from_dict(data_vaziodcv)
+
 
 
 # Paradas
@@ -67,11 +74,7 @@ df_paradas["Dur. Prev."] = pd.to_timedelta(
 #df_wb = pd.DataFrame.from_dict(data_wb)
 
 
-# Heating
-file_ht = open('dados/HEAT_j.json')
-data_ht = json.load(file_ht)
 
-df_ht = pd.DataFrame.from_dict(data_ht)
 
 file_rm.close()
 file_sm.close()
