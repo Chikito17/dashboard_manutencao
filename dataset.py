@@ -58,7 +58,7 @@ df_vaziodcv = pd.DataFrame.from_dict(data_vaziodcv)
 
 
 # Paradas
-file_paradas = open('dados/Paradas.json')
+file_paradas = open('dados/Parada.json')
 data_paradas = json.load(file_paradas)
 
 df_paradas = pd.DataFrame.from_dict(data_paradas)
@@ -74,10 +74,6 @@ df_paradas["Dur. Prev."] = pd.to_timedelta(
 
 
 
-
-
-
-
 file_rm.close()
 file_sm.close()
 file_dc.close()
@@ -86,5 +82,5 @@ file_dcv.close()
 file_dcv700.close()
 file_vaziodcv.close()
 file_paradas.close()
-#file_wb.close()
+file_wb.close()
 file_ht.close()
