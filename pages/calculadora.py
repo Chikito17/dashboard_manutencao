@@ -56,10 +56,10 @@ with aba2:
 
     cold1, cold2, cold3 = st.columns(3)
     with cold1:
-        raio = float(st.number_input("Frequ."))
-        rot = float(st.number_input("Polo"))
+        raio = float(st.number_input("Raio"))
+        rot = float(st.number_input("Rotacao"))
         if (raio and rot) !=0:
-            velmetros = (2 * 3,14159 * raio * (rot/60))
+            velmetros = (2.0 * 3,14159 * raio * (rot/60.0))
             velkm = (2.0 * 3.14159 * raio * (rot/60.0)*3.6)
         else:
             velmetros = 0.0
