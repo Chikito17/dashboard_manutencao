@@ -81,7 +81,7 @@ with aba2:
         else:
             vel = 0.0 
     with colr2:
-        st.metric('Velocidade Motor CC', f'{vel}RPM')
+        st.metric('Velocidade Motor CC', f'{vel} RPM')
 
 
 
