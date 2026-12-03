@@ -6,7 +6,7 @@ st.markdown(
         color:#FF5C00;
         text-align:left;
     ">
-    Conversão de Sinais Analógicos em Unidade de Engenharia
+    Conversão de Sinais
     </h1>
     """,
     unsafe_allow_html=True
@@ -53,4 +53,21 @@ with aba2:
         st.metric("RPM",rotacao)
     with colrot3:
         st.metric("Rad/s", rads)
+
+    cold1, cold2, cold3 = st.columns(3)
+    with cold1:
+        raio = float(st.number_input("Frequência"))
+        rot = float(st.number_input("Polos"))
+        if (raio and rot) !=0:
+            velmetros = (2 * 3,14159 * raio * (rot/60))
+            velkm = (2 * 3.14159 * raio * (rot/60)*3.6)
+        else:
+            velmetros = 0.0
+            velkm = 0.0
+    with cold2:
+        st.metric('Velocidade m/s', velmetros)
+    with cold3:
+        st.metric('Velocidade Km/h', velkm)
+
+
 
