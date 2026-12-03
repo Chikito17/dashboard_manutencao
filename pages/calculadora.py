@@ -12,7 +12,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-aaba1, aba2, aba3, aba4, aba5 = st.tabs(
+aba1, aba2, aba3, aba4, aba5 = st.tabs(
     ['Analógicos', 'Motores', 'Temperatura', 'Pressão', 'Vazão']
 )
 
