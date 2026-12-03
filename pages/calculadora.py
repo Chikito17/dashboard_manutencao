@@ -88,15 +88,18 @@ with aba3:
     st.title('Sinal PT100')
     colpt1, colpt2 = st.columns(2)
     with colpt1:
+        ro = 100.0
+        a = 3.9083e-3
+        b = -5.775e-7
         pt = float(st.number_input('Resistencia'))
-        kc= 1 - (pt/100.0)
-        delta = ((3.9083e-3*3.9083e-3)- 4 * -5.775e-7 * kc)
+        kc= 1 - (pt/ro)
+        delta = ((a*a)- 4 * b * kc)
         if pt !=0:
-            ptcem = (-3.9083e-3 + math.sqrt(delta))/2 * -5.775e-7
+            ptcem = (-a + math.sqrt(delta))/(2 * b)
         else:
             ptcem = 0.0
     with colpt2:
-        st.metric('PT100', ptcem)
+        st.metric('PT100', f'{ptcem} Ohm')
 
 
 
