@@ -80,6 +80,9 @@ with aba2:
             vel = (ea - (ia*ra))/(fl*k)
         else:
             vel = 0.0
+    with colr2:
+        st.metric('Velocidade Motor CC', vel)
+
 
 
 
