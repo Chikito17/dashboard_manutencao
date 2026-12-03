@@ -12,20 +12,37 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-st.title('Configure os Ranges do Sinal') 
-with st.sidebar.expander('Corrente/Tensão'):
-    sinal = st.slider('Sinal', -20.0 , 20.0, 1.0, 0.5 )
+aba1, aba2, aba3, aba4, aba5 = st.tabs[('Analogicos', 'Motores', 'Pressão', 'Vazão')]
 
-col1, col2 = st.columns(2)
+with aba1:
+    st.title('Configure os Ranges do Sinal') 
+    with st.sidebar.expander('Corrente/Tensão'):
+        sinal = st.slider('Sinal', -20.0 , 20.0, 1.0, 0.5 )
 
-with col1:
-    s_min = float(st.number_input("Sinal Min"))
-    s_max = float(st.number_input("Sinal Max"))
-    r_min = float(st.number_input("Range Min"))
-    r_max = float(st.number_input("Range Max"))
-    if (r_max !=0) and (s_max - s_min) > 0:
-        valor_ma = ((sinal - s_min) / (s_max - s_min)) * (r_max - r_min)
-    else: valor_ma = 0.0
+    col1, col2 = st.columns(2)
 
-with col2:
-    st.metric('Unidade de Engenharia', valor_ma)
+    with col1:
+        s_min = float(st.number_input("Sinal Min"))
+        s_max = float(st.number_input("Sinal Max"))
+        r_min = float(st.number_input("Range Min"))
+        r_max = float(st.number_input("Range Max"))
+        if (r_max !=0) and (s_max - s_min) > 0:
+            valor_ma = ((sinal - s_min) / (s_max - s_min)) * (r_max - r_min)
+        else: valor_ma = 0.0
+
+    with col2:
+        st.metric('Unidade de Engenharia', valor_ma)
+
+with aba2:
+    colrot1, colrot2, colrot3 = st.columns(3)
+    with colrot1:
+        st.title('Velocidade do Motor')
+        rpm = float(st.number_input("RPM"))
+        polo = float(st.number_input("Polos"))
+        rotacao = (120 * rpm) / polo
+        rads = rotacao * 0.10472
+    with colrot2:
+        st.metric("RPM",rotacao)
+    with colrot3:
+        st.metric("Rad/s", rads)
+
