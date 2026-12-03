@@ -1,4 +1,5 @@
 import streamlit as st 
+import math
 
 st.markdown(
     """
@@ -83,7 +84,19 @@ with aba2:
     with colr2:
         st.metric('Velocidade Motor CC', f'{vel} RPM')
 
-
+with aba3:
+    st.title('Sinal PT100')
+    colpt1, colpt2 = st.columns(2)
+    with colpt1:
+        pt = float(st.number_input('Resistencia'))
+        kc= 1 - (pt/100.0)
+        delta = ((3.9083e-3*3.9083e-3)- 4 * -5.775e-7 * kc)
+        if pt !=0:
+            ptcem = (-3.9083e-3 + math.sqrt(delta))/2 * -5.775e-7
+        else:
+            ptcem = 0.0
+    with colpt2:
+        st.metric('PT100', ptcem)
 
 
 
