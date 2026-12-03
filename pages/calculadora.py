@@ -34,7 +34,7 @@ with aba1:
         else: valor_ma = 0.0
 
     with col2:
-        st.metric('Unidade de Engenharia', valor_ma)
+        st.metric('Unidade de Engenharia', f'{valor_ma:.2f}')
 
 with aba2:
     colrot1, colrot2, colrot3 = st.columns(3)
@@ -51,9 +51,9 @@ with aba2:
 
     
     with colrot2:
-        st.metric("RPM",rotacao)
+        st.metric("RPM",f'{rotacao:.2f}')
     with colrot3:
-        st.metric("Rad/s", rads)
+        st.metric("Rad/s", f'{rads:.2f}')
 
     cold1, cold2, cold3 = st.columns(3)
     with cold1:
@@ -66,9 +66,9 @@ with aba2:
             velmetros = 0.0
             velkm = 0.0
     with cold2:
-        st.metric('Velocidade m/s', velmetros)
+        st.metric('Velocidade', f'{velmetros:.2f} m/s')
     with cold3:
-        st.metric('Velocidade Km/h', velkm)
+        st.metric('Velocidade', f'{velkm:.2f} Km/h')
     st.title('Motor CC') 
     colr1, colr2 = st.columns(2)
     with colr1:
@@ -99,7 +99,7 @@ with aba3:
         else:
             ptcem = 0.0
     with colpt2:
-        st.metric('PT100', f'{ptcem} Ohm')
+        st.metric('PT100', f'{ptcem:.2f} Ohm')
 
 
 
