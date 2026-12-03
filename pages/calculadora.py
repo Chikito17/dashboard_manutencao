@@ -59,7 +59,7 @@ with aba2:
         raio = float(st.number_input("Raio"))
         rot = float(st.number_input("Rotacao"))
         if (raio and rot) !=0:
-            velmetros = 120.0 #(2.0 * 3,14159 * raio * (rot/60.0))
+            velmetros = 2.0 * 3,14159 * raio * (rot/60.0)
             velkm = 50.0 #(2.0 * 3.14159 * raio * (rot/60.0)*3.6)
         else:
             velmetros = 0.0
