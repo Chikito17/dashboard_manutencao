@@ -65,9 +65,9 @@ with aba2:
             velmetros = 0.0
             velkm = 0.0
     with cold2:
-        st.metric('Velocidade m/s', velmetros)
+        st.metric('', velmetros)
     with cold3:
-        st.metric('Velocidade Km/h', velkm)
+        st.metric('', velkm)
 
 
 
