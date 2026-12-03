@@ -76,12 +76,12 @@ with aba2:
         ra = float(st.number_input('Resistencia de Arm'))
         fl = float(st.number_input('Fluxo'))
         k = float(st.number_input('Const. K'))
-        if (fl and ra) != 0:
+        if (fl and k) != 0:
             vel = (ea - (ia*ra))/(fl*k)
         else:
-            vel = 0.0
+            vel = 0.0 
     with colr2:
-        st.metric('Velocidade Motor CC', vel)
+        st.metric('Velocidade Motor CC', f'{vel}RPM')
 
 
 
