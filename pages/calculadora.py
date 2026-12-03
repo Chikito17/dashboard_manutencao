@@ -12,7 +12,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-aba1, aba2, aba3, aba4, aba5 = st.tabs[('Analogicos', 'Motores', 'Pressão', 'Vazão')]
+aba1, aba2, aba3, aba4, aba5 = st.tabs[('Analogicos', 'Motores', 'Temperatura', 'Pressão', 'Vazão')]
 
 with aba1:
     st.title('Configure os Ranges do Sinal') 
