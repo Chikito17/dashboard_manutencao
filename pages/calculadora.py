@@ -41,7 +41,7 @@ with aba2:
         st.title('Velocidade do Motor')
         rpm = float(st.number_input("RPM"))
         polo = float(st.number_input("Polos"))
-        if rpm and rotacao != 0:
+        if (rpm and polo) != 0.0:
             rotacao = (120.0 * rpm) / polo
             rads = rotacao * 0.10472
         else:
@@ -50,7 +50,7 @@ with aba2:
 
         
     with colrot2:
-        st.metric("RPM",rotacao)
+        st.metric("Frequência",rotacao)
     with colrot3:
         st.metric("Rad/s", rads)
 
