@@ -48,7 +48,7 @@ with aba2:
             rotacao = 0.0
             rads = 0.0
 
-        
+    
     with colrot2:
         st.metric("RPM",rotacao)
     with colrot3:
@@ -68,6 +68,19 @@ with aba2:
         st.metric('Velocidade m/s', velmetros)
     with cold3:
         st.metric('Velocidade Km/h', velkm)
+    st.title('Motor CC') 
+    colr1, colr2 = st.columns(2)
+    with colr1:
+        ea = float(st.number_input('Tensao de Arm.'))
+        ia = float(st.number_input('Corrente de Arm'))
+        ra = float(st.number_input('Resistencia de Arm'))
+        fl = float(st.number_input('Fluxo'))
+        k = float(st.number_input('Const. K'))
+        if (fl and ra) != 0:
+            vel = (ea - (ia*ra))/(fl*k)
+        else:
+            vel = 0.0
+
 
 
 
