@@ -60,7 +60,7 @@ with aba2:
         rot = float(st.number_input("Polo"))
         if (raio and rot) !=0:
             velmetros = (2 * 3,14159 * raio * (rot/60))
-            velkm = (2 * 3.14159 * raio * (rot/60)*3.6)
+            velkm = (2.0 * 3.14159 * raio * (rot/60.0)*3.6)
         else:
             velmetros = 0.0
             velkm = 0.0
