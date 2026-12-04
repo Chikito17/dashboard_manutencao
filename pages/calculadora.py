@@ -100,10 +100,7 @@ with aba3:
             ptcem = 0.0
     with colpt2:
         st.metric('PT100', f'{ptcem:.2f} Ohm')
-
-
     
-
     st.title('°c em F')
     colc1, colc2 = st.columns(2)
     with colc1:
@@ -123,7 +120,7 @@ with aba3:
             celci = (far - 32) / 1.8
         else:
             celci = 0.0
-    with colc2:
+    with farc2:
         st.metric('Temperatura', f'{celci:.2f} c')
 
     st.title('°c em K')
