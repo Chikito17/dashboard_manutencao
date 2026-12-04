@@ -30,7 +30,7 @@ with aba1:
         r_min = float(st.number_input("Range Min"))
         r_max = float(st.number_input("Range Max"))
         if (r_max !=0) and (s_max - s_min) > 0:
-            valor_ma = (((sinal - s_min) / (s_max - s_min)) )* ((r_max - r_min) + r_min)
+            valor_ma = (((sinal - s_min) / (s_max - s_min)) ) * ((r_max - r_min)) + r_min
         else: valor_ma = 0.0
 
     with col2:
