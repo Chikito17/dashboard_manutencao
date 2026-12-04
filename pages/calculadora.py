@@ -152,9 +152,9 @@ with aba4:
     st.title('Bar em PSI')
     bar1, bar2 = st.columns(2)
     with bar1:
-        bar = float(st.text_input('Pressao Bar'))
-        if bar !=0:
-            psi = bar * 14.5038
+        br = float(st.text_input('Pressao Bar'))
+        if br !=0:
+            psi = br * 14.5038
         else:
             psi = 0
 
