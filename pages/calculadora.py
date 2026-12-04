@@ -164,9 +164,9 @@ with aba4:
     st.title('Bar em Kgf/cm2')
     ba1, ba2 = st.columns(2)
     with ba1:
-        ba =st.text_input('Pressao Bar')
+        ba = float(st.text_input('Pressao Bar'))
         if ba !=0:
-            kg = bar * 14.5038
+            kg = ba * 14.5038
         else:
             kg = 0
 
@@ -176,7 +176,7 @@ with aba4:
     st.title('Bar em Pa')
     baa1, baa2 = st.columns(2)
     with baa1:
-        ba =st.text_input('Pressao Bar')
+        ba = float(st.text_input('Pressao Bar'))
         if b !=0:
             pa = b * 100000
         else:
@@ -188,9 +188,9 @@ with aba4:
     st.title('Bar em mmca')
     baar1, baar2 = st.columns(2)
     with baar1:
-        baaa =st.text_input('Pressao Bar')
+        baaa = float(st.text_input('Pressao Bar'))
         if baaa !=0:
-            mmca = bar * 10197,16
+            mmca = baaa * 10197,16
         else:
             mmca = 0
 
