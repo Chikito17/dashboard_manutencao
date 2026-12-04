@@ -110,7 +110,7 @@ with aba3:
         else:
             far = 0.0
     with colc2:
-        st.metric('Temperatura', f'{far} F')
+        st.metric('Temperatura', f'{far:.2f} F')
 
     st.title('F em °c')
     farc1, farc2 = st.columns(2)
@@ -121,7 +121,7 @@ with aba3:
         else:
             celci = 0.0
     with colc2:
-        st.metric('Temperatura', f'{celci} c')
+        st.metric('Temperatura', f'{celci:.2f} c')
 
     st.title('°c em K')
     c1, c2 = st.columns(2)
@@ -132,18 +132,18 @@ with aba3:
         else:
             celci = 0.0
     with c2:
-        st.metric('Temperatura', f'{celci} K')
+        st.metric('Temperatura', f'{celci:.2f} K')
 
     st.title('K em °c')
     k1, k2 = st.columns(2)
     with k1:
-        ke1 = float(st.number_input('celc'))
+        ke1 = float(st.number_input('K'))
         if ke1 != 0:
             kelv = ke1 - 273.15
         else:
             kelv = 0.0
     with k2:
-        st.metric('Temperatura', f'{kelv} °c')
+        st.metric('Temperatura', f'{kelv:.2f} °c')
 
 
 
