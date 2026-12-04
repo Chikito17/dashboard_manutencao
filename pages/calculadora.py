@@ -176,7 +176,7 @@ with aba4:
     st.title('Bar em Pa')
     baa1, baa2 = st.columns(2)
     with baa1:
-        ba = float(st.number_input('Pressão Bar-Pa'))
+        b = float(st.number_input('Pressão Bar-Pa'))
         if b != 0.0:
             pa = b * 100000
         else:
