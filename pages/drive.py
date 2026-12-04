@@ -46,7 +46,7 @@ with aba1:
 
 with aba2:
       
-    if df_falha != None:
+    if df_falha != '':
         st.metric('Codigo', 'F'+df_falha['Código'].item())
         st.subheader("Descrição da falha")
         linha = df_falha.iloc[0]
