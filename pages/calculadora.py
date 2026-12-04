@@ -101,5 +101,49 @@ with aba3:
     with colpt2:
         st.metric('PT100', f'{ptcem:.2f} Ohm')
 
+    st.title('°c em F')
+    colc1, colc2 = st.columns(2)
+    with colc1:
+        celc = float(st.number_input('°c'))
+        if celc != 0:
+            far = (celc * (9/5)) + 32
+        else:
+            far = 0.0
+    with colc2:
+        st.metric('Temperatura', f'{far} F')
+
+    st.title('F em °c')
+    farc1, farc2 = st.columns(2)
+    with farc1:
+        farenh = float(st.number_input('F'))
+        if farenh != 0:
+            celci = (far - 32) / 1.8
+        else:
+            celci = 0.0
+    with colc2:
+        st.metric('Temperatura', f'{celci} °c')
+
+    st.title('°c em K')
+    c1, c2 = st.columns(2)
+    with c1:
+        ce1 = float(st.number_input('°c'))
+        if ce1 != 0:
+            celci = ce1 + 273.15
+        else:
+            celci = 0.0
+    with c2:
+        st.metric('Temperatura', f'{celci} K')
+
+    st.title('K em °c')
+    k1, k2 = st.columns(2)
+    with k1:
+        ke1 = float(st.number_input('°c'))
+        if ke1 != 0:
+            kelv = ke1 - 273.15
+        else:
+            kelv = 0.0
+    with k2:
+        st.metric('Temperatura', f'{kelv} °c')
+
 
 
