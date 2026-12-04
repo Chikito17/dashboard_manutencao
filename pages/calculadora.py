@@ -230,7 +230,7 @@ with aba6:
     with forc1:
         to = float(st.number_input('Força em T'))
         if to != 0.0:
-            kn = to * 9806.65
+            kn = to * 9.80665
         else:
             kn = 0.0
 
@@ -238,15 +238,15 @@ with aba6:
         st.metric('Força', f'{kn:.2f} KN')
 
     st.title('Força KN-T')
-    forc, forc = st.columns(2)
-    with forc:
+    foc1, foc2 = st.columns(2)
+    with foc1:
         kil = float(st.number_input('Força em KN'))
         if kil != 0.0:
-            ton = kil / 9806.65
+            ton = kil / 9.80665
         else:
             ton = 0.0
 
-    with forc:
+    with foc2:
         st.metric('Força', f'{ton:.2f} T')
 
 
