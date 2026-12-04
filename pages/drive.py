@@ -59,7 +59,7 @@ with aba2:
             st.dataframe(df_vaziodcv)
     except:
          st.dataframe(df_vaziodcv)
-st.metric('Codigo', 'F'+df_falha['Código'].item())
+
 
 
         
