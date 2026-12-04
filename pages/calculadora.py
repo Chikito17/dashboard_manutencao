@@ -36,6 +36,8 @@ with aba1:
     with col2:
         st.metric('Unidade de Engenharia', f'{valor_ma:.2f}')
 
+###################### MOTORES ##############################
+
 with aba2:
     colrot1, colrot2, colrot3 = st.columns(3)
     with colrot1:
@@ -83,7 +85,7 @@ with aba2:
             vel = 0.0 
     with colr2:
         st.metric('Velocidade Motor CC', f'{vel} RPM')
-
+########################   TEMPERATURAS ##########################################
 with aba3:
     st.title('Sinal PT100')
     colpt1, colpt2 = st.columns(2)
@@ -144,6 +146,59 @@ with aba3:
             kelv = 0.0
     with k2:
         st.metric('Temperatura', f'{kelv:.2f} °c')
+
+####################   PRESSAO  ############################################
+with aba4:
+    st.title('Bar em PSI')
+    bar1, bar2 = st.columns(2)
+    with bar1:
+        bar =st.text_input('Pressao Bar')
+        if bar !=0:
+            ps1 = bar * 14.5038
+        else:
+            psi = 0
+
+    with bar2:
+        st.metric('PSI', f'{psi:.2f} PSI')
+
+    st.title('Bar em Kgf/cm2')
+    ba1, ba2 = st.columns(2)
+    with ba1:
+        ba =st.text_input('Pressao Bar')
+        if ba !=0:
+            kg = bar * 14.5038
+        else:
+            kg = 0
+
+    with ba2:
+        st.metric('PSI', f'{kg:.2f} Kgf/cm2')
+
+    st.title('Bar em Pa')
+    baa1, baa2 = st.columns(2)
+    with baa1:
+        ba =st.text_input('Pressao Bar')
+        if b !=0:
+            pa = b * 100000
+        else:
+            pa = 0
+
+    with baa2:
+        st.metric('PSI', f'{pa:.2f} Pa')
+
+    st.title('Bar em mmca')
+    baar1, baar2 = st.columns(2)
+    with baar1:
+        baaa =st.text_input('Pressao Bar')
+        if baaa !=0:
+            mmca = bar * 10197,16
+        else:
+            mmca = 0
+
+    with baar2:
+        st.metric('mmca', f'{mmca:.2f} mmca')
+
+
+
 
 
 
