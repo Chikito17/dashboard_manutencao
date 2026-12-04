@@ -190,7 +190,7 @@ with aba4:
     with baar1:
         baaa = float(st.number_input('Pressão Bar-mmca'))
         if baaa != 0.0:
-            mmca = baaa * 10197,16
+            mmca = baaa * 10197.16
         else:
             mmca = 0.0
 
