@@ -121,7 +121,7 @@ with aba3:
         else:
             celci = 0.0
     with colc2:
-        st.metric('Temperatura', f'{celci} °c')
+        st.metric('Temperatura', f'{celci} c')
 
     st.title('°c em K')
     c1, c2 = st.columns(2)
