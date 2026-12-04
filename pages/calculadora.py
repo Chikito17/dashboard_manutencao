@@ -154,7 +154,7 @@ with aba4:
     with bar1:
         bar =st.text_input('Pressao Bar')
         if bar !=0:
-            ps1 = bar * 14.5038
+            psi = bar * 14.5038
         else:
             psi = 0
 
