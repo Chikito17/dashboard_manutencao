@@ -137,7 +137,7 @@ with aba3:
     st.title('K em °c')
     k1, k2 = st.columns(2)
     with k1:
-        ke1 = float(st.number_input('c'))
+        ke1 = float(st.number_input('celc'))
         if ke1 != 0:
             kelv = ke1 - 273.15
         else:
