@@ -13,8 +13,8 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-aba1, aba2, aba3, aba4, aba5 = st.tabs(
-    ['Analógicos', 'Motores', 'Temperatura', 'Pressão', 'Vazão']
+aba1, aba2, aba3, aba4, aba5, aba6 = st.tabs(
+    ['Analógicos', 'Motores', 'Temperatura', 'Pressão', 'Vazão', 'Força']
 )
 
 with aba1:
@@ -222,6 +222,32 @@ with aba5:
 
     with va2:
         st.metric('Vazão m3/h', f'{mh:.2f} m3/h')
+
+################# Força   ###########################################
+with aba6:
+    st.title('Força T-KN')
+    forc1, forc2 = st.columns(2)
+    with forc1:
+        to = float(st.number_input('Força em T'))
+        if to != 0.0:
+            kn = to * 9806.65
+        else:
+            kn = 0.0
+
+    with forc2:
+        st.metric('Força' f'{kn:.2f} KN')
+
+    st.title('Força KN-T')
+    forc, forc = st.columns(2)
+    with forc:
+        kil = float(st.number_input('Força em KN'))
+        if kil != 0.0:
+            ton = kil / 9806.65
+        else:
+            ton = 0.0
+
+    with forc:
+        st.metric('Força' f'{ton:.2f} T')
 
 
 
