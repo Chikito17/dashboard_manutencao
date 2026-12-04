@@ -235,7 +235,7 @@ with aba6:
             kn = 0.0
 
     with forc2:
-        st.metric('Força' f'{kn:.2f} KN')
+        st.metric('Força', f'{kn:.2f} KN')
 
     st.title('Força KN-T')
     forc, forc = st.columns(2)
@@ -247,7 +247,7 @@ with aba6:
             ton = 0.0
 
     with forc:
-        st.metric('Força' f'{ton:.2f} T')
+        st.metric('Força', f'{ton:.2f} T')
 
 
 
