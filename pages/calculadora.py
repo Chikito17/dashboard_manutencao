@@ -153,10 +153,10 @@ with aba4:
     bar1, bar2 = st.columns(2)
     with bar1:
         br = float(st.text_input('Pre. Bar'))
-        if br !=0:
+        if br != 0.0:
             psi = br * 14.5038
         else:
-            psi = 0
+            psi = 0.0
 
     with bar2:
         st.metric('PSI', f'{psi:.2f} PSI')
@@ -165,10 +165,10 @@ with aba4:
     ba1, ba2 = st.columns(2)
     with ba1:
         ba = float(st.text_input('Pressao Bar'))
-        if ba !=0:
+        if ba != 0.0:
             kg = ba * 14.5038
         else:
-            kg = 0
+            kg = 0.0
 
     with ba2:
         st.metric('PSI', f'{kg:.2f} Kgf/cm2')
@@ -177,10 +177,10 @@ with aba4:
     baa1, baa2 = st.columns(2)
     with baa1:
         ba = float(st.text_input('Pressao Bar'))
-        if b !=0:
+        if b != 0.0:
             pa = b * 100000
         else:
-            pa = 0
+            pa = 0.0
 
     with baa2:
         st.metric('PSI', f'{pa:.2f} Pa')
@@ -189,10 +189,10 @@ with aba4:
     baar1, baar2 = st.columns(2)
     with baar1:
         baaa = float(st.text_input('Pressao Bar'))
-        if baaa !=0:
+        if baaa != 0.0:
             mmca = baaa * 10197,16
         else:
-            mmca = 0
+            mmca = 0.0
 
     with baar2:
         st.metric('mmca', f'{mmca:.2f} mmca')
