@@ -126,7 +126,7 @@ with aba3:
     st.title('°c em K')
     c1, c2 = st.columns(2)
     with c1:
-        ce1 = float(st.number_input('°c'))
+        ce1 = float(st.number_input('c'))
         if ce1 != 0:
             celci = ce1 + 273.15
         else:
