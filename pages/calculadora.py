@@ -199,7 +199,7 @@ with aba4:
 
 ####################### Vazao  ##################################################
 with aba5:
-    st.title('Vazão m3/h-ls')
+    st.title('Vazão m3/h-l/s')
     vaz1, vaz2 = st.columns(2)
     with vaz1:
         va = float(st.number_input('Vazão m3/h'))
@@ -211,7 +211,7 @@ with aba5:
     with vaz2:
         st.metric('Vazão l/s', f'{ls:.2f} l/s')
 
-    st.title('Vazão ls-m3/h')
+    st.title('Vazão l/s-m3/h')
     va1, va2 = st.columns(2)
     with va1:
         lsec = float(st.number_input('Vazão l/s'))
