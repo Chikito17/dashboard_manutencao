@@ -2976,7 +2976,7 @@
         "Drive": "ACS800-ABB"
     },
     {
-        "Código": "8E08",
+        "Código": "F01000",
         "Descrição": "Erro de software interno\nOcorreu um erro de software interno.\nValor de falha (r0949, interpretar hexadecimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- avaliar buffer de falha (r0945).\n- executar um POWER ON (desligar/ligar) em todos os componentes.\n- se necessário, verificar os dados na memória não volátil (por exemplo, cartão de memória).\n- atualizar o Firmware para uma versão mais recente.\n- entrar em contato com o Suporte Técnico.\n- substituir a Unidade de Controle.",
         "Drive": "G120-Siemens"
