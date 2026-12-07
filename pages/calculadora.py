@@ -102,7 +102,7 @@ with aba3:
         else:
             ptcem = 0.0
     with colpt2:
-        st.metric('PT100', f'{ptcem:.2f} Ohm')
+        st.metric('PT100', f'{ptcem:.2f} °c')
     
     st.title('°c em F')
     colc1, colc2 = st.columns(2)
