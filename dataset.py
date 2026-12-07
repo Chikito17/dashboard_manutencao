@@ -32,10 +32,10 @@ data_dcv = json.load(file_dcv)
 df_dcv = pd.DataFrame.from_dict(data_dcv)
 
 # Falha DCV
-file_dcv700 = open('dados/DCV700_F.json')
-data_dcv700 = json.load(file_dcv700)
+file_drive = open('dados/Drive_fault.json')
+data_drive = json.load(file_drive)
 
-df_dcv700 = pd.DataFrame.from_dict(data_dcv700)
+df_drive = pd.DataFrame.from_dict(data_drive)
 
 # Heating
 file_ht = open('dados/HEAT.json')
@@ -79,7 +79,7 @@ file_sm.close()
 file_dc.close()
 file_smf.close()
 file_dcv.close()
-file_dcv700.close()
+file_drive.close()
 file_vaziodcv.close()
 file_paradas.close()
 file_wb.close()
