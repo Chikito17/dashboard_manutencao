@@ -28,7 +28,7 @@ if filtro_desc:
 
 ##################### Codigo para as Falhas
 st.sidebar.title('Codigo de Falha:')
-filtro_falha = st.sidebar.text_input('Digite o codigo DCV700/ACS800/Baumiller/Siemens G120')
+filtro_falha = st.sidebar.text_input('Digite o codigo DCV700/ACS800/Baumiller/Siemens G120').upper()
 
 # Mantém o original intacto e trabalha numa cópia
 df_falha = df_drive.copy()
