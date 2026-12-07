@@ -63,15 +63,24 @@ with aba1:
 #          st.dataframe(df_vaziodcv)
 
 with aba2:
-      
+
     if filtro_falha:
-        
-        st.metric('Modelo', df_falha['Drive'].item())
-        st.subheader("Descrição da falha")
-        linha = df_falha.iloc[0]
-        st.write(linha["Descrição"])
-        with st.expander("Procedimento de correção"):
-            st.text(linha["O que fazer"])
+
+        if df_falha.empty:
+            st.warning("Código não encontrado.")
+
+        else:
+            linha = df_falha.iloc[0]
+
+            st.metric("Modelo", linha["Drive"])
+            st.metric("Código", linha["Código"])
+
+            st.subheader("Descrição da falha")
+            st.write(linha["Descrição"])
+
+            with st.expander("Procedimento de correção"):
+                st.write(linha["O que fazer"])
+
     else:
         st.dataframe(df_vaziodcv)
         
