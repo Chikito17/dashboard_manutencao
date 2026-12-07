@@ -120,7 +120,7 @@ with aba3:
     with farc1:
         farenh = float(st.number_input('F'))
         if farenh != 0:
-            celci = (far - 32) / 1.8
+            celci = (farenh - 32) / 1.8
         else:
             celci = 0.0
     with farc2:
