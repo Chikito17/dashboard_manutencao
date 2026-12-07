@@ -72,8 +72,9 @@ with aba2:
         else:
             linha = df_falha.iloc[0]
 
-            st.metric("Modelo", linha["Drive"])
             st.metric("Código", linha["Código"])
+            st.metric("Modelo", linha["Drive"])
+            
 
             st.subheader("Descrição da falha")
             st.write(linha["Descrição"])
