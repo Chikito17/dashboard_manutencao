@@ -57,8 +57,8 @@ with aba2:
                 st.write(linha["Descrição"])
                 with st.expander("Procedimento de correção"):
                     st.text(linha["O que fazer"])
-            else:
-                st.dataframe(df_vaziodcv)
+            #else:
+                #st.dataframe(df_vaziodcv)
         with coldrive2:
             st.metric('Modelo', df_falha['Drive'].item())
     except:
