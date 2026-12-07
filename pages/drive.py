@@ -28,7 +28,7 @@ if filtro_desc:
 
 ##################### Codigo para as Falhas
 st.sidebar.title('Codigo de Falha:')
-filtro_falha = st.sidebar.text_input('Digite o codigo')
+filtro_falha = st.sidebar.text_input('Digite o codigo DCV700/ACS800/Baumiller/Siemens G120')
 
 # Mantém o original intacto e trabalha numa cópia
 df_falha = df_drive.copy()
@@ -44,23 +44,6 @@ with aba1:
     st.dataframe(df_filtrado)
     
 
-# with aba2:
-
-#     try: 
-        
-#         if filtro_falha:
-            
-#             st.metric('Codigo', f"{df_falha['Código'].item()} | {df_falha['Drive'].item()}")
-#             st.subheader("Descrição da falha")
-#             linha = df_falha.iloc[0]
-#             st.write(linha["Descrição"])
-#             with st.expander("Procedimento de correção"):
-#                 st.text(linha["O que fazer"])
-#         #else:
-#             #st.dataframe(df_vaziodcv)
-        
-#     except:
-#          st.dataframe(df_vaziodcv)
 
 with aba2:
 
