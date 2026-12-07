@@ -1,6 +1,6 @@
 import streamlit as st
 from dataset import df_dcv
-from dataset import df_dcv700
+from dataset import df_drive
 from dataset import df_vaziodcv
 
 st.markdown(
@@ -31,7 +31,7 @@ st.sidebar.title('Codigo de Falha:')
 filtro_falha = st.sidebar.text_input('Digite o codigo')
 
 # Mantém o original intacto e trabalha numa cópia
-df_falha = df_dcv700.copy()
+df_falha = df_drive.copy()
 
 if filtro_falha:
     df_falha = df_falha[df_falha['Código'] == filtro_falha]
@@ -47,16 +47,20 @@ with aba1:
 with aba2:
 
     try: 
-        if filtro_falha:
-            
-            st.metric('Codigo', 'F'+df_falha['Código'].item())
-            st.subheader("Descrição da falha")
-            linha = df_falha.iloc[0]
-            st.write(linha["Descrição"])
-            with st.expander("Procedimento de correção"):
-                st.text(linha["O que fazer"])
-        else:
-            st.dataframe(df_vaziodcv)
+        coldrive1, coldrive2 = st.columns(2)
+        with coldrive1:
+            if filtro_falha:
+                
+                st.metric('Codigo', df_falha['Código'].item())
+                st.subheader("Descrição da falha")
+                linha = df_falha.iloc[0]
+                st.write(linha["Descrição"])
+                with st.expander("Procedimento de correção"):
+                    st.text(linha["O que fazer"])
+            else:
+                st.dataframe(df_vaziodcv)
+        with coldrive2:
+            st.metric('Modelo', df_falha['Drive'].item())
     except:
          st.dataframe(df_vaziodcv)
 

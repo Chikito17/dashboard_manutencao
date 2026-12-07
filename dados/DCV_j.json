@@ -316,7 +316,7 @@
         "grupo": "8",
         "nome": "FEXC1_CUR_TC\n",
         "tipo": "l2",
-        "numero": "802",
+        "numero": "801",
         "descricao": "Constante de tempo do filtro da corrente de campo real.",
         "escala": "",
         "max": "32767",
