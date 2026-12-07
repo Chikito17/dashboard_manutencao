@@ -44,23 +44,38 @@ with aba1:
     st.dataframe(df_filtrado)
     
 
-with aba2:
+# with aba2:
 
-    try: 
+#     try: 
         
-        if filtro_falha:
+#         if filtro_falha:
             
-            st.metric('Codigo', f"{df_falha['Código'].item()} | {df_falha['Drive'].item()}")
-            st.subheader("Descrição da falha")
-            linha = df_falha.iloc[0]
-            st.write(linha["Descrição"])
-            with st.expander("Procedimento de correção"):
-                st.text(linha["O que fazer"])
-        #else:
-            #st.dataframe(df_vaziodcv)
+#             st.metric('Codigo', f"{df_falha['Código'].item()} | {df_falha['Drive'].item()}")
+#             st.subheader("Descrição da falha")
+#             linha = df_falha.iloc[0]
+#             st.write(linha["Descrição"])
+#             with st.expander("Procedimento de correção"):
+#                 st.text(linha["O que fazer"])
+#         #else:
+#             #st.dataframe(df_vaziodcv)
         
-    except:
-         st.dataframe(df_vaziodcv)
+#     except:
+#          st.dataframe(df_vaziodcv)
+
+with aba2:
+      
+    if filtro_falha:
+        
+        st.metric('Codigo', f"{df_falha['Código'].item()} | {df_falha['Drive'].item()}")
+        st.subheader("Descrição da falha")
+        linha = df_falha.iloc[0]
+        st.write(linha["Descrição"])
+        with st.expander("Procedimento de correção"):
+            st.text(linha["O que fazer"])
+    else:
+        st.dataframe(df_vaziodcv)
+        
+  
 
 
 
