@@ -47,20 +47,18 @@ with aba1:
 with aba2:
 
     try: 
-        coldrive1, coldrive2 = st.columns(2)
-        with coldrive1:
-            if filtro_falha:
-                
-                st.metric('Codigo', df_falha['Código'].item())
-                st.subheader("Descrição da falha")
-                linha = df_falha.iloc[0]
-                st.write(linha["Descrição"])
-                with st.expander("Procedimento de correção"):
-                    st.text(linha["O que fazer"])
-            #else:
-                #st.dataframe(df_vaziodcv)
-        with coldrive2:
-            st.metric('Modelo', df_falha['Drive'].item())
+        
+        if filtro_falha:
+            
+            st.metric('Codigo', f"{df_falha['Código'].item()} | {df_falha['Drive'].item()}")
+            st.subheader("Descrição da falha")
+            linha = df_falha.iloc[0]
+            st.write(linha["Descrição"])
+            with st.expander("Procedimento de correção"):
+                st.text(linha["O que fazer"])
+        #else:
+            #st.dataframe(df_vaziodcv)
+        
     except:
          st.dataframe(df_vaziodcv)
 
