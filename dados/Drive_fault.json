@@ -2979,361 +2979,361 @@
         "Código": "F01000",
         "Descrição": "Erro de software interno\nOcorreu um erro de software interno.\nValor de falha (r0949, interpretar hexadecimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- avaliar buffer de falha (r0945).\n- executar um POWER ON (desligar/ligar) em todos os componentes.\n- se necessário, verificar os dados na memória não volátil (por exemplo, cartão de memória).\n- atualizar o Firmware para uma versão mais recente.\n- entrar em contato com o Suporte Técnico.\n- substituir a Unidade de Controle.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01001",
         "Descrição": "Exceção FloatingPoint (Ponto flutuante)\n\nOcorreu uma exceção durante uma operação com o tipo de dados FloatingPoint (Ponto Flutuante).\nO erro pode ser causado pelo sistema básico ou uma aplicação OA (por exemplo, FBLOCKS, DCC).\nValor de falha (r0949, interpretar hexadecimal):\nSomente para solução de problemas internos da Siemens.\nNota:\nConsultar r9999 para obter mais informações sobre essa falha.\nr9999[0]: Número de falha.\nr9999[1]: Contador de programa no momento em que a exceção ocorreu.\nr9999[2]: Causa da exceção FloatingPoint.\nBit 0 = 1: Operação inválida\nBit 1 = 1: Divisão por zero\nBit 2 = 1: Sobrefluxo\nBit 3 = 1: Subfluxo\nBit 4 = 1: Resultado inexato",
         "O que fazer": "- executar um POWER ON (desligar/ligar) em todos os componentes.\n- verificar a configuração e os sinais dos blocos em FBLOCKS.\n- verificar a configuração e os sinais dos quadros DCC.\n- atualizar o Firmware para uma versão mais recente.\n- entrar em contato com o Suporte Técnico.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01002",
         "Descrição": "Erro de software interno\nOcorreu um erro de software interno.\nValor de falha (r0949, interpretar hexadecimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "executar um POWER ON (desligar/ligar) em todos os componentes.\n- atualizar o Firmware para uma versão mais recente.\n- entrar em contato com o Suporte Técnico.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01003",
         "Descrição": "Atraso de reconhecimento ao acessar à memória\nUma área da memória acessada que não retorna um \"READY\" (Pronta).\nValor de falha (r0949, interpretar hexadecimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- executar um POWER ON (desligar/ligar) em todos os componentes.\n- entrar em contato com o Suporte Técnico.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "N01004",
         "Descrição": "Erro de software interno\nOcorreu um erro de software interno.\nValor de falha (r0949, hexadecimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- ler o parâmetro de diagnóstico (r9999).\n- entrar em contato com o Suporte Técnico.\nConsultar também: r9999 (Diagnóstico complementar interno de erro de software)",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01005",
         "Descrição": "Erro de upload/download de arquivo\nO upload ou o download de dados EEPROM não foi bem sucedido.\nValor de falha (r0949, interpretar hexadecimal):\nyyxxxx hex: yy = número do componente, xxxx = causa da falha\nxxxx = 000B hex = 11 dec:\nUm componente da unidade de alimentação detectou um erro de checksum.\nxxxx = 000F hex = 15 dec:\nA unidade de alimentação selecionada não aceitará o conteúdo do arquivo EEPROM.\nxxxx = 0011 hex = 17 dec:\nUm componente da unidade de alimentação detectou um erro de acesso interno.\nxxxx = 0012 hex = 18 dec:\nApós várias tentativas de comunicação, não há resposta do componente da unidade de alimentação.\nxxxx = 008B hex = 140 dec:\nO arquivo EEPROM do componente da unidade de alimentação não está disponível no cartão de\nmemória.\nxxxx = 008D hex = 141 dec:\nFoi sinalizado um comprimento inconsistente do arquivo de firmware. É possível que o\ndownload/upload tenha sido interrompido.\nxxxx = 0090 hex = 144 dec:\nAo verificar se o arquivo foi carregado, o componente detectou uma falha (checksum). É possível que o\narquivo no cartão de memória esteja com defeito.\nxxxx = 0092 hex = 146 dec:\nEste SW ou HW não suporta a função selecionada.\nxxxx = 009C hex = 156 dec:\nUm componente com o número de componente especificado não está disponível (p7828).\nxxxx = Valores adicionais:\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "Salvar um arquivo de firmware adequado ou o arquivo EEPROM para upload ou download na pasta\n\"/ee_sac/\" no cartão de memória.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01009",
         "Descrição": "CU: Temperatura excessiva do módulo de controle\nA temperatura (r0037[0]) do módulo de controle (Unidade de Controle) excedeu o valor limite\nespecificado.",
         "O que fazer": "- verificar a entrada de ar da Unidade de Controle.\n- verificar o ventilador da Unidade de Controle.\nNota:\nO alarme é automaticamente suspenso assim que o valor limite diminui.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01010",
         "Descrição": "Tipo de unidade desconhecido\nFoi encontrado um tipo de unidade desconhecido.",
         "O que fazer": "- substituir o Módulo de Alimentação.\n- executar um POWER ON (desligar/ligar).\n- atualizar o Firmware para uma versão mais recente.\n- entrar em contato com o Suporte Técnico.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01015",
         "Descrição": "Erro de software interno\nOcorreu um erro de software interno. Valor de falha (r0949, interpretar decimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- executar um POWER ON (desligar/ligar) em todos os componentes.\n- atualizar o Firmware para uma versão mais recente.\n- entrar em contato com o Suporte Técnico.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01016",
         "Descrição": "Alteração de firmware\nPelo menos um arquivo de firmware no diretório foi ilegalmente alterado na memória não volátil (cartão\nde memória/memória do\ndispositivo) em relação à versão quando enviado da fábrica.\nValor de alarme (r2124, interpretar decimal):\n0: A checksum de um arquivo está incorreta.\n1: Arquivo ausente.\n2: Muitos arquivos.\n3: Versão de firmware incorreta.\n4: Checksum incorreta do arquivo de back-up.",
         "O que fazer": "Para a memória não volátil do firmware (cartão de memória/memória do dispositivo), restaurar a\ncondição de entrega.\nNota:\nO arquivo envolvido pode ser lido usando o parâmetro r9925.\nO status da verificação de firmware é exibido usando r9926.\nConsultar também: r9925 (Arquivo de firmware incorreto), r9926 (Status de verificação de firmware)",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01017",
         "Descrição": "Alteração das listas de componentes\nNo cartão de memória, um arquivo no diretório /SIEMENS/SINAMICS/DATA ou\n/ADDON/SINAMICS/DATA foi ilegalmente alterado em relação àquele fornecido pela fábrica. Não são\npermitidas alterações nesse diretório. CONSULTE MANUAL A5E33839529 PG778",
         "O que fazer": "Para o arquivo no cartão de memória envolvido, restaurar o status originalmente fornecido pela fábrica.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01018",
         "Descrição": "A reinicialização foi interrompida diversas vezes\nA reinicialização do módulo foi interrompida diversas vezes. Como consequência, o módulo reinicializa\ncom a configuração de fábrica.\nPossíveis razões da interrupção da reinicialização:\n- fonte de alimentação interrompida.\n- CPU com defeito.\n- parametrização inválida.",
         "O que fazer": "- executar um POWER ON (desligar/ligar). Depois de ligar, o módulo reinicializa a partir da parametrização\nválida (se disponível).\n- restaurar a parametrização válida.\nExemplos:\na) Realizar um primeiro comissionamento, salvar e executar um POWER ON (desligar/ligar).\nb) Carregar outro parâmetro válido de backup (por exemplo, do cartão de memória), salvar e executar um\nPOWER ON (desligar/ligar).\nNota:\nSe a situação de falha repetir, então essa falha será novamente emitida depois de diversas reinicializações\ninterrompidas.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01019",
         "Descrição": "A gravação na mídia de dados removível não foi bem sucedida\nO acesso de gravação na mídia de dados removível não foi bem sucedido.",
         "O que fazer": "Remover e verificar a mídia de dados removível. Executar o backup de dados novamente.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01020",
         "Descrição": "A gravação no disco RAM não foi bem sucedida\nUm acesso de gravação no disco RAM interno não foi bem sucedido.",
         "O que fazer": "Adaptar o tamanho de arquivo do livro de registro do sistema para o disco RAM interno (p9930).\nConsultar também: p9930 (Ativação do livro de registro do sistema)",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01021",
         "Descrição": "Mídia de dados removível como mídia de armazenagem de dados USB a partir do PC utilizado\nA mídia de dados removível é utilizada como mídia de armazenagem de dados USB a partir de um PC\nComo consequência, a unidade não pode acessar à mídia de dados removível. No backup, os dados de\nconfiguração não podem ser salvos na mídia de dados removível.\nValor de alarme (r2124, interpretar decimal):\n1: A proteção de know-how e da cópia da mídia de dados removível está ativa. O backup está inibido.\n2: O backup dos dados de configuração é feito apenas na Unidade de Controle.\nConsultar também: r7760 (Status de proteção de gravação/proteção de know-how), r9401 (Remover status\ndo cartão de memória com segurança)",
         "O que fazer": "Desativar a conexão de USB com o PC e fazer backup dos dados de configuração.\nNota:\nO alarme é automaticamente cancelado durante a desconexão de USB ou na remoção da mídia de dados\nremovível.\nConsultar também: r9401 (Remover status do cartão de memória com segurança)",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01023",
         "Descrição": "Tempo limite do software (interno)\nOcorreu um tempo limite de software interno.\nValor de falha (r0949, interpretar decimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- executar um POWER ON (desligar/ligar) em todos os componentes.\n- atualizar o Firmware para uma versão mais recente.\n- entrar em contato com o Suporte Técnico.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01028",
         "Descrição": "Erro de configuração\nA parametrização descarregada foi gerada com um tipo de módulo diferente (N° de pedido, MLFB).",
         "O que fazer": "Salvar parâmetros de modo não volátil (p0971 = 1).",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01030",
         "Descrição": "Falha de sinal de vida do controle principal\nPara o controle principal ativo do PC, nenhum sinal de vida foi recebido dentro do tempo de\nmonitoramento.\nO controle principal retornou para a interconexão BICO ativa.",
         "O que fazer": "Definir o tempo de monitoramento mais alto no PC ou, se necessário, desativar completamente a função de\nmonitoramento.\nPara o software de comissionamento, o tempo de monitoramento é definido conforme a seguir:\n<Drive> -> Commissioning -> Control panel -> Button \"Fetch master control\" (Unidade - Comissionamento -\nPainel de controle - botão \"Buscar controle principal) -> Uma janela é exibida para definir o tempo de\nmonitoramento em milissegundos.\nAviso:\nO tempo de monitoramento deve ser definido tão curto quanto possível. Um tempo longo de monitoramento\nsignifica uma resposta tardia em caso de falha de comunicação!",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01033",
         "Descrição": "Comutação de unidades: Valor de parâmetro de referência inválido\nAo comutar as unidades para o tipo de representação citado, não é permitido que qualquer um dos\nparâmetros de referência seja equivalente a 0,0\nValor de falha (r0949, parâmetro):\nParâmetro de referência cujo valor é 0,0.\nConsultar também: p0505 (Seleção do sistema de unidades), p0595 (Seleção de unidade tecnológica)",
         "O que fazer": "Definir o valor do parâmetro de referência para um número diferente de 0,0.\nConsultar também: p0304, p0305, p0310, p0596, p2000, p2001, p2002, p2003, r2004",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01034",
         "Descrição": "Comutação de unidades: Valores do parâmetro de cálculo após uma alteração do valor de referência mal\nsucedida.\nA alteração de um parâmetro de referência significou que, para um parâmetro envolvido, o valor selecionado não\npode ser recalculado na representação por unidade. A alteração foi rejeitada e o valor de parâmetro original foi\nrestaurado.\nValor de falha (r0949, parâmetro):\nParâmetro cujo valor não pode ser recalculado.\nConsultar também: p0304, p0305, p0310, p0596, p2000, p2001, p2002, p2003, r2004",
         "O que fazer": "- Selecionar o valor do parâmetro de referência de modo que o parâmetro envolvido possa ser calculado na\nrepresentação por unidade.\n- Seleção de unidade tecnológica (p0595) antes de alterar o parâmetro de referência p0596, definir p0595 = 1.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01035",
         "Descrição": "ACX: Arquivo de backup de parâmetro corrompido\nQuando a Unidade de Controle é reinicializada, nenhum conjunto completo de dados foi encontrado a partir dos arquivos\nde backup de parâmetro. A última vez em que a parametrização foi salva, isso não foi completamente realizado.\nÉ possível que o backup tenha sido interrompido ao desligar ou retirar o cartão de memória.\nValor de alarme (r2124, interpretar hexadecimal):\nddccbbaa hex:\naa = 01 hex:\nA energização foi realizada sem o backup de dados. A unidade encontra-se na configuração de fábrica.\naa = 02 hex:\nO último registro de dados de backup interno disponível foi carregado. A parametrização deve ser verificada.\nRecomenda-se que a parametrização seja novamente descarregada.\naa = 03 hex:\nO último registro de dados disponível do cartão de memória foi carregado. A parametrização deve ser verificada.\naa = 04 hex:\nUm backup de dados inválido foi carregado a partir do cartão de memória na unidade. A unidade encontra-se na\nconfiguração de fábrica.\ndd, cc, bb:\nSomente para solução de problemas internos da Siemens.\nConsultar também: p0971 (Salvar parâmetros)",
         "O que fazer": "- Refazer download do projeto com o software de comissionamento.\n- salvar todos os parâmetros (p0971 = 1 ou \"copiar RAM para ROM\"",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01036",
         "Descrição": "ACX: Arquivo de backup de parâmetro ausente\nAo fazer download da parametrização de serviço, não é possível localizar um arquivo de backup de\nparâmetro PSxxxyyy.ACX associado a um objeto de unidade.\nValor de falha (r0949, interpretar hexadecimal):\nByte 1: yyy no nome de arquivo PSxxxyyy.ACX\nyyy = 000 --> arquivo de backup de consistência\nyyy = 001 ... 062 --> número do objeto de unidade\nyyy = 099 --> arquivo de backup de parâmetro PROFIBUS\nByte 2, 3, 4:\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "Se salvou os dados do projeto usando o software de comissionamento, realizar um novo download para\nseu projeto.\nSalvar utilizando a função \"Copiar RAM para ROM\" ou com p0971 = 1.\nIsso significa que os arquivos de parâmetro são novamente gravados na memória não volátil.\nNota: Se não foi realizado um backup dos dados do projeto, então será necessário um novo primeiro\ncomissionamento",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01038",
         "Descrição": "ACX: Carregamento do arquivo de backup de parâmetro mal sucedido\nOcorreu um erro ao fazer o download dos arquivos PSxxxyyy.ACX ou PTxxxyyy.ACX a partir da memória\nnão volátil.\nValor de falha (r0949, interpretar hexadecimal):\nByte 1: yyy no nome de arquivo PSxxxyyy.ACX\nyyy = 000 -- > arquivo de backup de consistência\nyyy = 001 ... 062 -- > número do objeto de unidade\nyyy = 099 -- > arquivo de backup de parâmetro PROFIBUS\nByte 2:\n255: Tipo de objeto de unidade incorreto.\n254: Comparação de topologia mal sucedida -> um tipo de objeto de unidade não pôde ser identificado.\nAs razões podem ser:\n- tipo de componente incorreto na topologia real\n- O componente não existe na topologia real.\n- Componente não ativo.\nValores adicionais:\nSomente para solução de problemas internos da Siemens.\nByte 4, 3:\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- se salvou os dados do projeto usando o software de comissionamento, realizar um novo download do\nprojeto. Salvar utilizando a função \"Copiar RAM para ROM\" ou com p0971 = 1. Isso significa que os\narquivos de parâmetro são novamente gravados na memória não volátil.\n- substituir o cartão de memória ou a Unidade de Controle.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01039",
         "Descrição": "ACX: Gravação no arquivo de backup de parâmetro mal sucedida\nA gravação em, pelo menos, um arquivo de backup de parâmetro PSxxxyyy.*** na memória não volátil não\nfoi bem sucedida.\n- no diretório /USER/SINAMICS/DATA/, pelo menos um arquivo de backup de parâmetro PSxxxyyy.*** tem\no atributo de arquivo \"somente leitura\" e não pode ser sobrescrito.\n- não há espaço livre de memória suficiente disponível.\n- a memória não volátil está com defeito e não é possível gravar nela.",
         "O que fazer": "- verificar o atributo de arquivo dos arquivos (PSxxxyyy.***, CAxxxyyy.***, CCxxxyyy.***) e, se necessário,\nalterar de \"somente leitura\" para \"gravável\".\n- verificar o espaço livre de memória na memória não volátil. São necessários aproximadamente 80 kbytes\nde espaço livre de memória para cada objeto de unidade no sistema.\n- substituir o cartão de memória ou a Unidade de Controle.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01040",
         "Descrição": "Salvar configurações de parâmetro e executar um POWER ON\nFoi alterado um parâmetro que exige que seja feito um backup dos parâmetros e a Unidade de Controle\ndeve ser desligada e novamente ligada.",
         "O que fazer": "Salvar parâmetros (p0971).\n- executar um POWER ON (desligar/ligar) para a Unidade de Controle.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01042",
         "Descrição": "Erro de parâmetro durante o download de projeto\nFoi detectado um erro ao realizar o download de um projeto usando o software de comissionamento (por\nexemplo, valor de parâmetro incorreto).\nPara o parâmetro especificado, foi detectado que os limites dinâmicos que foram excedidos possivelmente\npodem depender de outros parâmetros.\nValor de falha (r0949, interpretar hexadecimal):\nccbbaaaa hex\naaaa = Parâmetro\nbb = Índice\ncc = causa da falha\n0: Número de parâmetro ilegal.\n1: O valor do parâmetro não pode ser alterado.\n2: Limite de valor inferior ou superior excedido.\n3: Sub-índice correto.\n4: Não há matriz, não há sub-índice.\n5: Tipos de dados incorretos.\n6: Configuração não permitida (somente redefinição).\n7: Um elemento descritivo não pode ser alterado.\n9: Dados descritivos não disponíveis.\n11: Não há um controle principal.\n15: Não há uma matriz de texto disponível.\n17: A tarefa não pode ser executada devido ao estado operacional.\n20: Valor ilegal.\n21: Resposta muito longa.\n22: Endereço de parâmetro ilegal.\n23: Formato ilegal.\n24: Número de valores não consistente.\n108: Unidade desconhecida.\nValores adicionais:\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- inserir o valor correto no parâmetro especificado.\n- identificar o parâmetro que restringe os limites do parâmetro especificado.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01043",
         "Descrição": "Erro fatal no download de projeto\nFoi detectado um erro fatal ao realizar o download de um projeto usando o software de comissionamento.\nValor de falha (r0949, interpretar decimal):\n1: O status de dispositivo não pode ser alterado para Download de Dispositivo (objeto de unidade\nATIVADO?).\n2: Número do objeto de unidade incorreto.\n8: O número máximo de objetos de unidade que podem ser gerados excedeu.\n11: Erro durante a geração de um objeto de unidade (componente global).\n12: Erro durante a geração de um objeto de unidade (componente da unidade).\n13: Tipo de objeto de unidade desconhecido.\n14: O status da unidade não pode ser alterado para \"pronto para operação\" (r0947 e r0949).\n15: O status da unidade não pode ser alterado para download da unidade.\n16: O status da unidade não pode ser alterado para \"pronto para operação\".\n18: Um novo download somente será possível se as configurações de fábrica forem restauradas para a\nunidade de acionamento.\n20: A configuração é inconsistente.\n21: Erro ao aceitar os parâmetros de download.\n22: Erro de download de SW interno.\n100: O download foi cancelado, pois nenhuma solicitação de gravação foi recebida do cliente de\ncomissionamento (por exemplo, para erro de comunicação).\nValores adicionais:\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- utilizar a versão atual do software de comissionamento.\n- modificar o projeto offline e fazer download novamente (por exemplo, comparar o motor e o Módulo de\nAlimentação no projeto offline e na unidade).\n- alterar o estado da unidade (é uma unidade girando ou há uma mensagem/sinal?).\n- observar cuidadosamente quaisquer outras mensagens/sinais e remover a causa deles.\n- reinicializar a partir de arquivos anteriormente salvos (desligar/ligar ou p0970).",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01044",
         "Descrição": "CU: Erro de dados descritivos\nFoi detectado um erro ao carregar os dados descritivos salvos na memória não volátil.",
         "O que fazer": "Substituir o cartão de memória ou a Unidade de Controle.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01045",
         "Descrição": "Dados de configuração inválidos\nFoi detectado um erro ao avaliar os arquivos de parâmetro PSxxxyyy.ACX, PTxxxyyy.ACX, CAxxxyyy.ACX\nou CCxxxyyy.ACX salvos na memória não volátil. Devido a esse fato, em certas circunstâncias, diversos\nvalores de parâmetro salvos não puderam ser aceitos. Consultar também r9406 a r9408.\nValor de alarme (r2124, interpretar hexadecimal): Somente para solução de problemas internos da\nSiemens.",
         "O que fazer": "- verificar os parâmetros exibidos em r9406 a r9408 e corrigí-los se necessário.\n- Restaurar a configuração de fábrica usando (p0970 = 1) e recarregar o projeto na unidade de\nacionamento.\nEm seguida, salvar a parametrização em STARTER utilizando a função \"Copiar RAM para ROM\" ou com\np0971 = 1. Esse procedimento sobrescreve os arquivos de parâmetro incorretos na memória não volátil - e\no alarme é suspenso.\nConsultar também: r9406 (número de parâmetro de arquivo PS, parâmetro não transferido), r9407 (índice\nde parâmetro de arquivo PS, parâmetro não transferido), r9408 (código de falha do arquivo PS, parâmetro\nnão transferido)",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01049",
         "Descrição": "Não é possível gravar no arquivo\nNão é possível gravar em um arquivo protegido contra gravação (PSxxxxxx.acx). A solicitação de gravação\nfoi interrompida.\nValor de alarme (r2124, interpretar decimal):\nNúmero do objeto de unidade.",
         "O que fazer": "Verificar se o atributo \"protegido contra gravação\" foi definido para os arquivos na memória não volátil em\n.../USER/SINAMICS/DATA/... Quando solicitado, remover a proteção contra gravação e salvar novamente\n(por exemplo, definir p0971 como 1).",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01054",
         "Descrição": "CU: Limite de sistema excedido\nPelo menos uma sobrecarga de sistema foi identificada.\nValor de falha (r0949, interpretar decimal):\n1: Carga muito alta do tempo de computação (r9976[1]).\n5: Carga máxima muito alta (r9976[5]).\nNota:\nNão será possível salvar os parâmetros enquanto essa falha estiver presente (p0971).\nConsultar também: r9976 (Utilização do sistema)",
         "O que fazer": "Para o valor de falha = 1, 5:\n- reduzir a carga do tempo de computação da unidade de acionamento (r9976[1] e r9976[5]) para menos\nde 100 %.\n- verificar os tempos de amostragem e ajustar, se necessário (p0115, p0799, p4099).\n- desativar os módulos de função.\n- desativar os objetos de unidade.\n- remover os objetos de unidade da topologia alvo.\n- observar as regras de topologia de DRIVE-CLiQ e, se necessário, alterar a topologia de DRIVE-CLiQ.\nAo utilizar o Quadro de Controle da Unidade (DCC) ou os blocos de função livre (FBLOCKS), o seguinte se\naplica:\n- a carga do tempo de computação dos grupos individuais de tempo de execução em um objeto de unidade\npode ser lida em r21005 (DCC) ou r20005 (FBLOCKS).\n- se necessário, a atribuição do grupo de tempo de execução (p21000, p20000) pode ser alterada para\naumentar o tempo de amostragem (r21001, r20001).\n- se necessário, reduzir o número de blocos calculados de forma cíclica (DCC) e/ou de blocos de função\n(FBLOCKS).",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01064",
         "Descrição": "CU: Erro interno (CRC)\nOcorreu um erro de checksum (erro de CRC) na memória de programa da Unidade de Controle.",
         "O que fazer": "- executar um POWER ON (desligar/ligar) em todos os componentes.\n- atualizar o Firmware para uma versão mais recente.\n- entrar em contato com o Suporte Técnico.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01066",
         "Descrição": "Memória buffer: 70 % do nível de preenchimento atingidos ou excedidos\nA memória buffer não volátil para alterações de parâmetro está preenchida em, pelo menos, 70 %.\nIsso também poderá ocorrer se a memória buffer estiver ativa (p0014 = 1) e os parâmetros mudarem\ncontinuamente via um sistema fieldbus.",
         "O que fazer": "Se necessário, desativar e limpar a memória buffer (p0014 = 0).\nSe necessário, limpar a memória buffer (p0014 = 2).\nNos casos a seguir, as entradas na memória buffer são transferidas para a ROM e a memória buffer é\nlimpa:\n- p0971 = 1\n- desligar/ligar a Unidade de Controle\nConsultar também: p0014 (Modo de memória buffer)",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01067",
         "Descrição": "Memória buffer: 100 % do nível de preenchimento atingidos\nA memória buffer não volátil para alterações de parâmetro está preenchida em 100 %.\nTodas as alterações de parâmetro adicionais não serão mais consideradas na memória buffer não volátil.\nNo entanto, as alterações de parâmetro ainda podem ser feitas na memória volátil (RAM).\nIsso também poderá ocorrer se a memória buffer estiver ativa (p0014 = 1) e os parâmetros mudarem\ncontinuamente via um sistema fieldbus.",
         "O que fazer": "Se necessário, desativar e limpar a memória buffer (p0014 = 0).\nSe necessário, limpar a memória buffer (p0014 = 2).\nNos casos a seguir, as entradas na memória buffer são transferidas para a ROM e a memória buffer é\nlimpa:\n- p0971 = 1\n- desligar/ligar a Unidade de Controle\nConsultar também: p0014 (Modo de memória buffer)",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01068",
         "Descrição": "CU: Sobrefluxo da memória de dados\nA utilização de uma área da memória de dados é muito grande.\nValor de falha (r0949, interpretar binário):\nBit 0 = 1: Memória 1 de dados de alta velocidade sobrecarregada\nBit 1 = 1: Memória 2 de dados de alta velocidade sobrecarregada\nBit 2 = 1: Memória 3 de dados de alta velocidade sobrecarregada\nBit 3 = 1: Memória 4 de dados de alta velocidade sobrecarregada",
         "O que fazer": "- desativar o módulo de função.\n- desativar o objeto de unidade.\n- remover o objeto de unidade da topologia alvo.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01069",
         "Descrição": "Backup de parâmetro e dispositivo incompatíveis\nO backup de parâmetro no cartão de memória e a unidade de acionamento não combinam.\nO módulo reinicializa com as configurações de fábrica.",
         "O que fazer": "- inserir um cartão de memória com um backup de parâmetro compatível e executar um POWER ON.\n- inserir um cartão de memória sem um backup de parâmetro e executar um POWER ON.\n- se necessário, retirar o cartão de memória e executar um POWER ON.\n- salvar os parâmetros (p0971 = 1).",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01072",
         "Descrição": "Cartão de memória restaurado a partir da cópia de backup\nA Unidade de Controle foi desligada durante a gravação no cartão de memória. Eis o porquê de a partição\nvisível apresentar um defeito.\nDepois de ligá-la, os dados da partição não visível (cópia de backup) foram gravados na partição visível.",
         "O que fazer": "Verificar se o firmware e a parametrização estão atualizados.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01073",
         "Descrição": "POWER ON necessário para cópia de backup no cartão de memória\nA atribuição de parâmetro na partição visível do cartão de memória mudou.\nPara que a cópia de backup no cartão de memória seja atualizada na partição não visível, é necessário\nexecutar um POWER ON ou uma redefinição de hardware (p0972) da Unidade de Controle.\nNota:\nÉ possível que um novo POWER ON seja solicitado por meio desse alarme (por exemplo, depois de salvar\ncom p0971 = 1).",
         "O que fazer": "- executar um POWER ON (desligar/ligar) para a Unidade de Controle.\n- realizar uma redefinição de hardware (botão RESET, p0972).",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01105",
         "Descrição": "CU: Memória insuficiente\nMuitos conjuntos de dados estão configurados nessa Unidade de Controle.\nValor de falha (r0949, interpretar decimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- reduzir o número de conjuntos de dados.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01107",
         "Descrição": "Falha ao salvar no cartão de memória\nNão foi possível salvar com sucesso os dados no cartão de memória.\n- O cartão de memória está com defeito.\n- espaço insuficiente no cartão de memória.\nValor de falha (r0949, interpretar decimal):\n1: O arquivo na RAM não pode ser aberto.\n2: O arquivo na RAM não pode ser lido.\n3: Não foi possível criar um novo diretório no cartão de memória.\n4: Não foi possível criar um novo arquivo no cartão de memória.\n5: Não foi possível gravar um novo arquivo no cartão de memória.",
         "O que fazer": "- tentar salvar novamente.\n- substituir o cartão de memória ou a Unidade de Controle.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01112",
         "Descrição": "CU: Unidade de alimentação não autorizada\nA unidade de alimentação conectada não pode ser utilizada juntamente com esta Unidade de Controle.\nValor de falha (r0949, interpretar decimal):\n1: A unidade de alimentação não é compatível (por exemplo, PM340).",
         "O que fazer": "Substituir a unidade de alimentação que não tem autorização por um componente autorizado.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01120",
         "Descrição": "Falha da inicialização do terminal\nOcorreu um erro de software interno enquanto as funções do terminal estavam inicializando.\nValor de falha (r0949, interpretar hexadecimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- executar um POWER ON (desligar/ligar) em todos os componentes.\n- atualizar o Firmware para uma versão mais recente.\n- entrar em contato com o Suporte Técnico.\n- substituir a Unidade de Controle.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01122",
         "Descrição": "Frequência alta demais na entrada da sonda de medição\nA frequência dos pulsos na entrada da sonda de medição está alta demais.\nValor de falha (r0949, interpretar decimal):\n1: DI 1 (term. 6)\n2: DI 3 (term. 8)",
         "O que fazer": "Reduzir a frequência dos pulsos na entrada da sonda de medição.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01152",
         "Descrição": "CU: Constelação inválida dos tipos de objeto de unidade\nNão é possível operar simultaneamente tipos de objeto de unidade SERVO, VECTOR e HLA.\nUm máximo de 2 desses tipos de objeto de unidade pode ser operado em uma Unidade de Controle.",
         "O que fazer": "- desligar a unidade.\n- restringir o uso dos tipos de objeto de unidade SERVO, VECTOR, HLA para um máximo de 2.\n- recomissionar a unidade.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01205",
         "Descrição": "CU: Sobrefluxo da fatia de tempo\nTempo de computação insuficiente.\nValor de falha (r0949, interpretar hexadecimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "Entrar em contato com o Suporte Técnico.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01250",
         "Descrição": "CU: Dados somente leitura incorretos na EEPROM da CU\nErro ao ler dados somente leitura da EEPROM na Unidade de Controle.\nValor de falha (r0949, interpretar decimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "- executar um POWER ON.\n- substituir a Unidade de Controle.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01251",
         "Descrição": "CU: Dados de gravação/leitura incorretos na EEPROM da CU\nErro ao ler dados de gravação/leitura da EEPROM na Unidade de Controle.\nValor de alarme (r2124, interpretar decimal):\nSomente para solução de problemas internos da Siemens.",
         "O que fazer": "Para o valor de alarme r2124 < 256, o seguinte se aplica:\n- executar um POWER ON.\n- substituir a Unidade de Controle.\nPara o valor de alarme r2124 >= 256, o seguinte se aplica:\n- limpar a memória de falha (p0952 = 0).\n- substituir a Unidade de Controle.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01257",
         "Descrição": "CU: Versão de firmware desatualizada\nO firmware da Unidade de Controle é muito antigo.\nValor de falha (r0949, interpretar hexadecimal):\nbbbbbbaa hex: aa = componente incompatível\naa = 01 hex = 1 dec:\nO firmware que será utilizado não é compatível com a Unidade de Controle.\naa = 02 hex = 2 dec:\nO firmware que será utilizado não é compatível com a Unidade de Controle.\naa = 03 hex = 3 dec:\nO firmware que será utilizado não é compatível com o Módulo de Alimentação.\naa = 04 hex = 4 dec:\nO firmware que será utilizado não é compatível com a Unidade de Controle.",
         "O que fazer": "Para o valor de falha = 1, 2, 4:\n- Atualizar o firmware da Unidade de Controle.\nPara o valor de falha = 3:\n- Atualizar o firmware da Unidade de Controle.\n- Substituir o Módulo de Alimentação por um componente compatível.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01340",
         "Descrição": "Topologia: Muitos componentes em uma linha\nPara o ciclo de comunicações selecionado, há muitos componentes DRIVE-CLiQ conectados em uma\nlinha da Unidade de Controle.",
         "O que fazer": "- verificar a fiação DRIVE-CLiQ.\n- reduzir o número de componentes na linha de DRIVE-CLiQ envolvida e distribuir esses componentes para\noutros soquetes de DRIVE-CLiQ da Unidade de Controle. Isso significa que a comunicação será uniformemente\ndistribuída por diversas linhas.\nPara o valor de falha = 1yy - 4yy também:\n- aumentar os tempos de amostragem (p0112, p0115, p4099). Se necessário, para DCC ou FBLOCKS, alterar a\natribuição do grupo de tempo de execução (p21000, p20000) para que o tempo de amostragem (r21001, r20001)\naumente.\n- se necessário, reduzir o número de blocos calculados de forma cíclica (DCC) e/ou de blocos de função\n(FBLOCKS).\n- reduzir os módulos de função (r0108).\n- estabelecer as condições de operação com um tempo de amostragem atual do controlador de 31,25 us (na linha\nde DRIVE-CLiQ, operar apenas os Módulos de Motor e os Módulos de Sensor com esse tempo de amostragem\ne utilizar apenas um Módulo de Sensor autorizado (por exemplo, SMC20 - isso significa um 3 na última posição\nda ordem numérica)).\n- Para um NX, o Módulo de Sensor correspondente para um segundo sistema de medição possivelmente\nexistente deve estar conectado a um soquete livre de DRIVE-CLiQ do NX.\nPara o valor de falha = 8yy também:\n- verificar as configurações dos ciclos (p0112, p0115, p4099). Os ciclos em uma linha de DRIVE-CLiQ devem ser\nnúmeros inteiros perfeitos múltiplos de outros. Como um ciclo em uma linha, todos os ciclos de todos os objetos\nde unidade nos parâmetros anteriormente mencionados se aplicam, os quais tem componentes na linha\nenvolvida.\nPara o valor de falha = 9yy também:\n- verificar as configurações dos ciclos (p0112, p0115, p4099). Quanto menor for a diferença de valor numérico\nentre dois ciclos, mais alto será o mínimo múltiplo comum. Esse comportamento tem uma influência\nsignificativamente mais forte quanto mais altos são os valores numéricos dos ciclos.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01505",
         "Descrição": "BICO: Não é possível estabelecer uma interconexão\nFoi definido um telegrama de PROFIdrive (p0922).\nNão foi possível estabelecer uma interconexão contida no telegrama.\nValor de falha (r0949, interpretar decimal):\nO receptor de parâmetros deve ser alterado.",
         "O que fazer": "Estabelecer outra interconexão.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01510",
         "Descrição": "BICO: A origem de sinal não é um tipo flutuante\nA saída de conector solicitada não tem o tipo de dados correto. Essa interconexão não é estabelecida.\nValor de falha (r0949, interpretar decimal):\nNúmero de parâmetro com o qual uma interconexão deve ser feita (saída de conector).Interconectar essa",
         "O que fazer": "saída de conector co Solução: m uma saída de conector que tenha um tipo de dados flutuante.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01511",
         "Descrição": "BICO: Interconexão com diferentes escalas\nA interconexão BICO solicitada foi estabelecida. No entanto, uma conversão é feita entre a saída BICO e a\nentrada BICO usando os valores de referência.\n- a saída BICO possui unidades normalizadas diferentes da entrada BICO.\n- mensagem somente para interconexões em um objeto de unidade.\nExemplo:\nA saída BICO tem, como unidade normalizada, uma tensão e a entrada BICO tem uma corrente.\nIsso significa que o fator p2002/p2001 é calculado entre a saída BICO e a entrada BICO.\np2002: contém o valor de referência para a corrente\np2001: contém o valor de referência para a tensão\nValor de falha (r0949, interpretar decimal):\nNúmero de parâmetro da entrada BICO (dissipador de sinal).",
         "O que fazer": "Não é necessária.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01512",
         "Descrição": "BICO: Nenhuma escala disponível\nFoi feita uma tentativa para determinar um fator de conversão para uma escala que não existe.\nValor de falha (r0949, interpretar decimal):\nUnidade (por exemplo, correspondente a SPEED (Velocidade)) para a qual foi feita uma tentativa para\ndeterminar um fator",
         "O que fazer": "Aplicar a escala ou verificar o valor de transferência.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01513",
         "Descrição": "BICO: Interconexão cruzada DO com diferentes escalas\nA interconexão BICO solicitada foi estabelecida. No entanto, uma conversão é feita entre a saída BICO e a\nentrada BICO usando os valores de referência. Uma interconexão é feita entre os diferentes objetos de\nunidade e a saída BICO possui unidades normalizadas diferentes da entrada BICO ou as unidades\nnormalizadas são as mesmas, mas os valores de referência são diferentes.\nExemplo 1:\nSaída BICO com uma unidade normalizada de tensão, entrada BICO com uma unidade normalizada de\ncorrente, saída BICO e entrada BICO residem em objetos de unidade diferentes. Isso significa que o fator\np2002/p2001 é calculado entre a saída BICO e a entrada BICO.\np2002: contém o valor de referência para a corrente\np2001: contém o valor de referência para a tensão\nExemplo 2:\nSaída BICO com uma unidade normalizada de tensão no objeto de unidade 1 (DO1), entrada BICO com\numa unidade normalizada de tensão no objeto de unidade 2 (DO2). Os valores de referência de tensão\n(p2001) dos dois objetos de unidade tem valores diferentes. Isso significa que o fator\np2001(DO1)/p2001(DO2) é calculado entre a saída BICO e a entrada BICO.\np2001: contém o valor de referência para a tensão, objetos de unidade 1, 2\nValor de falha (r0949, interpretar decimal):\nNúmero de parâmetro da entrada BICO (dissipador de sinal).",
         "O que fazer": "Não é necessária.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01514",
         "Descrição": "BICO: Erro ao gravar durante uma reconexão\nUm parâmetro não pôde ser gravado durante uma operação de reconexão (por exemplo, durante uma\nreinicialização ou um download - mas também pode ocorrer em uma operação normal).\nExemplo:\nAo gravar em uma entrada BICO com um formato de palavra dupla (DWORD), no segundo índice, as áreas\nde memória se sobrepõem (por exemplo, p8861). O parâmetro é então restabelecido para a configuração\nde fábrica.\nValor de alarme (r2124, interpretar decimal):\nNúmero de parâmetro da entrada BICO (dissipador de sinal).",
         "O que fazer": "Não é necessária.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01515",
         "Descrição": "BICO: Não é permitido gravar um parâmetro, pois o controle principal está ativo\nAo alterar o número de CDS ou ao copiar de CDS, o controle principal está ativo.",
         "O que fazer": "Se necessário, retornar o controle principal e repetir a operação.",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "A01590",
         "Descrição": "Unidade: Intervalo de manutenção do motor expirado\nO intervalo de serviço/manutenção selecionado para esse motor foi atingido.\nValor de alarme (r2124, interpretar decimal):\nNúmero do conjunto de dados do motor.\nConsultar também: p0650 (Horas operacionais reais do motor), p0651 (Intervalo de manutenção em horas\noperacionais do motor)",
         "O que fazer": "realizar o serviço/manutenção e redefinir o intervalo de serviço/manutenção (p0651).",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01600",
         "Descrição": "SI P1 (CU): PARADA A iniciada\nA função \"Segurança Integrada\" incorporada na unidade no processador 1 detectou um erro e iniciou uma\nPARADA A.\n- o procedimento de verificação forçada (parada de teste) do caminho de sinal de desligamento seguro no\nprocessador 1 não foi bem sucedido.\n- resposta subsequente à falha F01611 (defeito em um canal de monitoramento).\nValor de falha (r0949, interpretar decimal):\n0: Solicitação de parada do processador 2.\n1005:\n- Pulsos suprimidos, embora STO não esteja selecionado e não haja uma PARADA A interna presente.\n- Para um Módulo de Alimentação com \"STO via terminais no Módulo de Alimentação\" (STO_A/STO_B),\nesses terminais estão ativos (chave DIP em \"ON\"). No entanto, a função \"STO via terminais no Módulo de\nAlimentação\" não foi habilitada (p9601.7 = p9801.7 = 0).\n1010: Pulsos habilitados, embora STO esteja selecionado ou há uma PARADA A interna presente.\n1011: Falha interna para habilitação do pulso no Módulo de Alimentação.\n1030: O sinal de retorno dos caminhos de sinal de desligamento seguro para a função \"STO via terminais\nno Módulo de Alimentação\" é diferente.\n9999: Resposta subsequente à falha F01611.",
         "O que fazer": "- marcar \"Torque desligado de modo seguro\" e desmarcar novamente.\n- executar um POWER ON (desligar/ligar) em todos os componentes.\n- substituir o Módulo de Alimentação envolvido.\nPara o valor de falha = 1005:\n- desativar os terminais de STO_A/STO_B no Módulo de Alimentação (definir as duas chaves DIP como\n\"OFF\") ou habilitar a função \"STO via terminais no Módulo de Alimentação\".\nPara o valor de falha = 1030:\n- verificar o tempo de discrepância e, se necessário, aumentar o valor (p9650/p9850).\n- verificar o terminal de STO no Módulo de Alimentação (problemas de contato).\nPara o valor de falha = 9999:\n- executar um diagnóstico para a falha F01611.\nNota: PM: Módulo de Alimentação\nSTO: Torque Desligado de Modo Seguro",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01611",
         "Descrição": "SI P1 (CU): Defeito em um canal de monitoramento",
         "O que fazer": "Consulte a pagina 793 de A5E33839529",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "N01620",
         "Descrição": "SI P1 (CU): Torque Desligado de Modo Seguro ativo\nA função \"Torque Desligado de Modo Seguro\" (STO) foi selecionada no processador 1 usando o\nterminal de entrada e está ativa.\nNota:\nEssa mensagem não resulta em uma resposta de parada segura.",
         "O que fazer": "Não é necessária.\nNota:\nSTO: Torque Desligado de Modo Seguro",
-        "Drive": "ACS800-ABB"
+        "Drive": "G120-Siemens"
     },
     {
         "Código": "F01000",
@@ -3560,7 +3560,7 @@
     {
         "Código": "A01073",
         "Descrição": "POWER ON necessário para cópia de backup no cartão de memória\nA atribuição de parâmetro na partição visível do cartão de memória mudou.\nPara que a cópia de backup no cartão de memória seja atualizada na partição não visível, é necessário\nexecutar um POWER ON ou uma redefinição de hardware (p0972) da Unidade de Controle.\nNota:\nÉ possível que um novo POWER ON seja solicitado por meio desse alarme (por exemplo, depois de salvar\ncom p0971 = 1).",
-        "O que fazer": "- executar um POWER ON (desligar/ligar) para a Unidade de Controle.\n- realizar uma redefinição de hardware (botão RESET, p0972).",
+        "O que fazer": "- executar um POWER ON (desligar/ligar) para a Unidade de Controle.\n- realizar uma redefinição de hardware (botão RESET, p0972).D",
         "Drive": "G120-Siemens"
     }
 ]
