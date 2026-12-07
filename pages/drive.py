@@ -66,7 +66,7 @@ with aba2:
       
     if filtro_falha:
         
-        #st.metric('Codigo', f"{df_falha['Código'].item()} | {df_falha['Drive'].item()}")
+        st.metric('Modelo', df_falha['Drive'].item())
         st.subheader("Descrição da falha")
         linha = df_falha.iloc[0]
         st.write(linha["Descrição"])
