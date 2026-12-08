@@ -97,14 +97,14 @@ with aba2:
     with pot2:
         st.metric('Potência', f'{kw} KW')
 
-    pot, pot = st.columns(2)
+    pot, pott = st.columns(2)
     with pot:
         k = float(st.number_input('Potência em KW'))
         if k !=0:
             c = k * 1,35962
         else:
             c = 0.0
-    with pot:
+    with pott:
         st.metric('Potência', f'{c} CV')
 ########################   TEMPERATURAS ##########################################
 with aba3:
