@@ -105,7 +105,7 @@ with aba2:
         else:
             c = 0.0
     with pott:
-        st.metric('Potência', f'{c:.2f} CV')
+        st.metric('Potência KW', f'{kw:.2f} CV')
 ########################   TEMPERATURAS ##########################################
 with aba3:
     st.title('Sinal PT100')
