@@ -86,6 +86,26 @@ with aba2:
             vel = 0.0 
     with colr2:
         st.metric('Velocidade Motor CC', f'{vel} RPM')
+
+    pot1, pot2 = st.columns(2)
+    with pot1:
+        cv = float(st.number_input('Potência em CV'))
+        if cv !=0:
+            kw = cv * 0.7355
+        else:
+            kw = 0.0
+    with pot2:
+        st.metric('Potência', f'{kw} KW')
+
+    pot, pot = st.columns(2)
+    with pot:
+        k = float(st.number_input('Potência em KW'))
+        if k !=0:
+            c = k * 1,35962
+        else:
+            c = 0.0
+    with pot:
+        st.metric('Potência', f'{c} CV')
 ########################   TEMPERATURAS ##########################################
 with aba3:
     st.title('Sinal PT100')
