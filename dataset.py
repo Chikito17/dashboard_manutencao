@@ -32,7 +32,7 @@ data_dcv = json.load(file_dcv)
 df_dcv = pd.DataFrame.from_dict(data_dcv)
 
 # Falha DCV
-file_drive = open('Drive_fault.json')#open('dados/Drive_fault.json')
+file_drive = open('dados/Drive_fault.json')
 data_drive = json.load(file_drive)
 
 df_drive = pd.DataFrame.from_dict(data_drive)
