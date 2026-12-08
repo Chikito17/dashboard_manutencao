@@ -101,11 +101,11 @@ with aba2:
     with pot:
         k = float(st.number_input('Potência em KW'))
         if k !=0:
-            c = k * 1,35962
+            cev = k * 1,35962
         else:
-            c = 0.0
+            cev = 0.0
     with pott:
-        st.metric('Potência KW', f'{c} CV')
+        st.metric('Potência KW', f'{cev} CV')
 ########################   TEMPERATURAS ##########################################
 with aba3:
     st.title('Sinal PT100')
