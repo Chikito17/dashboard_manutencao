@@ -99,9 +99,9 @@ with aba2:
 
     pot, pott = st.columns(2)
     with pot:
-        k = float(st.number_input('Potência em KW'))
-        if k !=0:
-            cev = k * 1,35962
+        kil = float(st.number_input('Potência em KW'))
+        if kil !=0:
+            cev = kil * 1,35962
         else:
             cev = 0.0
     with pott:
