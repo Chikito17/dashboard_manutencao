@@ -180,7 +180,7 @@ with aba4:
             psi = 0.0
 
     with bar2:
-        st.metric('PSI', f'{psi:.2f} PSI')
+        st.metric('PSI', f'{psi:.4f} PSI')
 
     st.title('Bar em Kgf/cm2')
     ba1, ba2 = st.columns(2)
@@ -192,7 +192,7 @@ with aba4:
             kg = 0.0
 
     with ba2:
-        st.metric('PSI', f'{kg:.2f} Kgf/cm2')
+        st.metric('PSI', f'{kg:.4f} Kgf/cm2')
 
     st.title('Bar em Pa')
     baa1, baa2 = st.columns(2)
@@ -204,7 +204,7 @@ with aba4:
             pa = 0.0
 
     with baa2:
-        st.metric('PSI', f'{pa:.2f} Pa')
+        st.metric('PSI', f'{pa:.4f} Pa')
 
     st.title('Bar em mmca')
     baar1, baar2 = st.columns(2)
@@ -216,7 +216,7 @@ with aba4:
             mmca = 0.0
 
     with baar2:
-        st.metric('mmca', f'{mmca:.2f} mmca')
+        st.metric('mmca', f'{mmca:.4f} mmca')
 
 ####################### Vazao  ##################################################
 with aba5:
