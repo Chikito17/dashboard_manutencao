@@ -187,7 +187,7 @@ with aba4:
     with ba1:
         ba = float(st.number_input('Pressão Bar-kgf/cm2'))
         if ba != 0.0:
-            kg = ba * 14.5038
+            kg = ba * 1.0197
         else:
             kg = 0.0
 
